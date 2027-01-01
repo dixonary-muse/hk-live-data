@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="robots" content="noindex" />
+<meta name="description" content="全港即時生活儀表板嘅數據鏡像：GitHub Actions 每 15 分鐘擷取官方開放數據檔案，儀表板同源讀取。Data mirror for the Hong Kong Live Life Dashboard: official open-data files fetched server-side every 15 minutes." />
+<title>全港即時生活儀表板數據 Hong Kong Live Dashboard Data</title>
+<style>
+  body { font-family: system-ui, -apple-system, "PingFang HK", "Microsoft JhengHei", sans-serif;
+         margin: 0; padding: calc(24px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));
+         line-height: 1.6; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; }
+  a { color: #0b7ea4; }
+  @media (prefers-color-scheme: dark) { a { color: #4cc3e6; } }
+</style>
+</head>
+<body>
+<main>
+<h1>📊 全港即時生活儀表板數據<br />Hong Kong Live Dashboard Data</h1>
+<p>呢度唔係 app，係<a href="https://dixonary-muse.github.io/hk-live-dashboard/">全港即時生活儀表板</a>嘅數據鏡像：部分官方開放數據主機唔容許瀏覽器跨站擷取，所以 GitHub Actions 每 15 分鐘喺伺服器端擷取同一批官方檔案存喺呢度，儀表板同源讀取並標明快照時間，唔係即時。</p>
+<p>This is not an app — it is the data mirror for the <a href="https://dixonary-muse.github.io/hk-live-dashboard/">Hong Kong Live Life Dashboard</a>. Some official open-data hosts block browser cross-origin fetching, so GitHub Actions fetches the same official files server-side every 15 minutes and stores them here; the dashboard reads them same-origin, labelled with the snapshot time — not real-time.</p>
+<p><a href="data/manifest.json">data/manifest.json</a>（每檔擷取時間／狀態 · per-file fetched time and status）</p>
+</main>
+</body>
+</html>
