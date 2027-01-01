@@ -1,0 +1,3868 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<licPharmacies>
+  <licPharmacy>
+    <companyName>A-LIVELY COMMUNITY PHARMACY O/B ABERDEEN KAI-FONG WELFARE ASSOCIATION LIMITED( 良躍社區藥房 )</companyName>
+    <companyAddress>SHOP NO. 114, G/F, WAH ON HOUSE, WAH FU (I) ESTATE,ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>35505460</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ACP MEDICATION MANAGEMENT CENTRE O/B ACTIVECAREPHARMACY LIMITED( 明心大藥房藥物管理中心 )</companyName>
+    <companyAddress>1ST FLOOR, 163 HOI BUN ROAD,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>39762668</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>AFFIANCE PHARMACY LIMITED( 誠德大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 7, GROUND FLOOR, ALBERT HOUSE, 26 CHENGTU ROAD,ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>25553337</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ALLRIGHT PHARMACY O/B WAI YU HOLDINGS LIMITED( 心悅藥房 )</companyName>
+    <companyAddress>SHOP A6 ON G/F, BLOCK A, SHEK PIK RESETTLEMENT, NOS. 70-84 HO PUI STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>67902306</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ANCHORMED PHARMACY O/B NEW TOWN MEDICAL &amp; DENTAL SERVICES LIMITED( 醫健坊藥房 )</companyName>
+    <companyAddress>ROOM 2306 &amp; 2307, 23/F, TUEN MUN PARKLANE SQUARE, 2 TUEN HI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>21165814</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>APOLLO DISPENSARY( 宇宙大葯房 )</companyName>
+    <companyAddress>SHOP B, G/F, 152 CASTLE PEAK ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>27255100</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ATHENA DISPENSARY O/B ATHENA DISPENSARY LIMITED( 春生厚藥房 )</companyName>
+    <companyAddress>SHOP I, G/F &amp; COCKLOFT, HING TAT MANSION, 351 NGAU TAU KOK ROAD,NGAU TAU KOK,KLN</companyAddress>
+    <district>NGAU TAU KOK</district>
+    <telNo>23899380</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ATHENA DISPENSARY O/B ATHENA DISPENSARY LIMITED( 春生厚參茸中西藥房 )</companyName>
+    <companyAddress>FLAT 306-307, PO KAN HOUSE, PO LAM ESTATE, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>27118789</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ATHENA DISPENSARY O/B ATHENA DISPENSARY LIMITED( 春生厚 )</companyName>
+    <companyAddress>SHOP B012, GROUND FLOOR, CHING LONG SHOPPING CENTRE, KAI TAK, KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>27590198</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BEST HEALTH DISPENSARY O/B BEST HEALTH (HK) DISPENSARY LIMITED( 百鍵藥房 )</companyName>
+    <companyAddress>G/F, NO. 47 FU HING STREET,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>31240088</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BO HONG DISPENSARY O/B BO HONG DISPENSARY COMPANY LIMITED( 寶康中西藥房 )</companyName>
+    <companyAddress>G/F, 51 TEXACO ROAD,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24227778</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BO ON DISPENSARY O/B BO ON COMPANY LIMITED( 寶安藥房 )</companyName>
+    <companyAddress>G/F, WHITTY STREET COURT, 34 &amp; 36 WHITTY STREET,SHEK TONG TSUI,HK</companyAddress>
+    <district>SHEK TONG TSUI</district>
+    <telNo>28661891</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BO SHUN DISPENSARY O/B BO SHUN COMPANY LIMITED( 寶信藥房 )</companyName>
+    <companyAddress>FLAT 104, 1/F, ISLAND PLACE , 500 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>31074885</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BO TAI DISPENSARY O/B BO TAI COMPANY LIMITED( 寶泰藥房 )</companyName>
+    <companyAddress>FLAT 1, PODIUM LEVEL 3, SCENEWAY PLAZA, LAM TIN,KLN</companyAddress>
+    <district>LAM TIN</district>
+    <telNo>27173368</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BRIGHTON PHARMACY LIMITED( 寶萊大藥房有限公司 )</companyName>
+    <companyAddress>G/F &amp; M/F, 118 NGA TSIN WAI ROAD,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>23838511</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BRIGHTON PHARMACY O/B BRIGHTON PHARMACY (SHOP 2) LIMITED( 寶萊大藥房 )</companyName>
+    <companyAddress>FLAT/RM G17, G/F, METRO CITY PHASE 2, 8 YAN KING ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>34211045</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BRILLIANT BRISK DISPENSARY LIMITED( 卓興大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 7 MA TAU KOK ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>27687322</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BRILLIANT BRISK DISPENSARY O/B BRILLIANT BRISK DISPENSARY LIMITED( 卓興大藥房 )</companyName>
+    <companyAddress>SHOP 4A, G/F, SITE 4, ABERDEEN CENTRE, ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>26586199</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BRILLIANT DISPENSARY LIMITED( 卓興西藥房有限公司 )</companyName>
+    <companyAddress>FLAT 3, G/F, HENG FA CHUEN WET MARKET STALLS, 100 SHING TAI ROAD,HENG FA CHUEN,HK</companyAddress>
+    <district>HENG FA CHUEN</district>
+    <telNo>28817823</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>BRILLIANT DISPENSARY O/B BRILLIANT DISPENSARY LIMITED( 卓興西藥房 )</companyName>
+    <companyAddress>SHOP 402, L4, METROPLAZA, 223 HING FONG ROAD,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>28180989</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>C &amp; M DISPENSARY O/B C &amp; M DISPENSARY LIMITED( 華達中西藥房 )</companyName>
+    <companyAddress>SHOP NO. 7, G/F, CHUNG AN BUILDING, 364 DES VOEUX ROAD WEST,SAI YING PUN,HK</companyAddress>
+    <district>SAI YING PUN</district>
+    <telNo>22394389</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>C &amp; P PHARMACY LIMITED( 康城大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 6A, G/F, AUSTIN PLAZA, 83 AUSTIN ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23771987</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CARING COMMUNITY PHARMACY O/B THE HONG KONG HEALTH CARE FEDERATION LIMITED( 關愛社區藥房 )</companyName>
+    <companyAddress>ROOM 802, 8/F, GOOD HOPE BUILDING, 612-618 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>2575 5807</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CARITAS ST. FRANCIS PHARMACY O/B SAINT FRANCIS UNIVERSITY( 明愛聖方濟各藥房 )</companyName>
+    <companyAddress>ROOM A316, 3/F, SAINT FRANCIS UNIVERSITY, 2 CHUI LING LANE,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>37024418</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CARY PHARMACY O/B RICH FUND TRADING LIMITED( 嘉利大藥房 )</companyName>
+    <companyAddress>G/F, 26 TUNG SING ROAD,ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>28140575</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CENTRAL UNIVERSE MEDICINE &amp; HEALTH CARE LIMITED( 中大保健藥業有限公司 )</companyName>
+    <companyAddress>SHOP N211, 2/F, TEMPLE MALL NORTH, UPPER WONG TAI SIN ESTATE, 136 LUNG CHEUNG ROAD,WONG TAI SIN,KLN</companyAddress>
+    <district>WONG TAI SIN</district>
+    <telNo>23220111</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CENTRE DISPENSARY LIMITED( 正佳藥房有限公司 )</companyName>
+    <companyAddress>G/F., 38 CENTRE STREET,SAI YING PUN,HK</companyAddress>
+    <district>SAI YING PUN</district>
+    <telNo>29144808</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CENTURY PHARMACY LIMITED( 世紀中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOPS NOS. 7A &amp; 7B, GROUND FLOOR, NO. 7 FA YUEN STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>27717881</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CEY PHARMACY LIMITED( 英輝大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 133, LEVEL 1, KWAI SHING EAST SHOPPING CENTRE, 63 KWAI SHING CIRCUIT,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>90321431</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHERRY MEGA DISPENSARY CO., LIMITED( 莉滿葯房有限公司 )</companyName>
+    <companyAddress>SHOP 1, G/F, CHEERRICK BUILDING, 61-69 SAU FU STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24439195</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHERRY MEGA DISPENSARY O/B TECH POWER LIMITED( 莉滿葯房 )</companyName>
+    <companyAddress>FLAT C, G/F, ON LEE BUILDING, NO. 104 ON NING ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24773390</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHEUNG CHOON DISPENSARY( 長春中西藥房 )</companyName>
+    <companyAddress>G/F, 11 MUT WAH STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>23410560</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHEUNG FUNG DISPENSARY AND SUPERMARKET LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP F14A-15A, TELFORD PLAZA PHASE 1, KOWLOON BAY,KLN</companyAddress>
+    <district>KOWLOON BAY</district>
+    <telNo>27546000</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHEUNG HING DISPENSARY COMPANY LIMITED( 祥興西藥房有限公司 )</companyName>
+    <companyAddress>G/F, 201 PEI HO STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>27782268</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHEUNG KONG TAK FAT DISPENSARY O/B CHEUNG KONG TAK FAT MEDICINE COMPANY LIMITED( 長江德發中西藥房 )</companyName>
+    <companyAddress>SHOP NO. 53, G/F, HARMONY GARDEN, SIU SAI WAN,HK</companyAddress>
+    <district>SIU SAI WAN</district>
+    <telNo>25051218</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHEUNG SHING DISPENSARY O/B TECHION SCOPE LIMITED( 長城國產藥業西葯房 )</companyName>
+    <companyAddress>FLAT 204A-205A , 2/F, WO CHE PLAZA, WO CHE ESTATE, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26975297</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHEUNG TAI DISPENSARY (H.K.) LIMITED( 長泰西藥房(香港)有限公司 )</companyName>
+    <companyAddress>GROUND FLOOR &amp; MEZZANINE FLOOR, HING LOONG BUILDING, 8A WING LOK STREET,SHEUNG WAN,HK</companyAddress>
+    <district>SHEUNG WAN</district>
+    <telNo>25452561</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHEUNG WAH DISPENSARY LIMITED( 祥華大藥房有限公司 )</companyName>
+    <companyAddress>G/F &amp; COCKLOFT, 39 HA HEUNG ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>23623209</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHEUNG YICK PHARMACY( 祥益西藥房 )</companyName>
+    <companyAddress>SHOP NO. L431, LEUNG KING PLAZA, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24555205</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHI MAN PHARMACY O/B SUN CHING MEDICINE COMPANY LIMITED( 智文藥房 )</companyName>
+    <companyAddress>FLAT 507, 5/F, TSZ WAN SHAN SHOPPING CENTRE, TSZ WAN SHAN,KLN</companyAddress>
+    <district>TSZ WAN SHAN</district>
+    <telNo>24637101</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHI MAN PHARMACY O/B SUN SHING MEDICINE COMPANY LIMITED( 智文藥房 )</companyName>
+    <companyAddress>SHOP 15, LEVEL 1, SOUTH WING, TREND PLAZA, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24042220</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHI MAN PHARMACY O/B SUN SOURCE MEDICINE COMPANY LIMITED( 智文藥房 )</companyName>
+    <companyAddress>SHOP 25E2, LEVEL 3, SHATIN PLAZA, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>23220960</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHI MAN PHARMACY O/B SUN WUI MEDICINE COMPANY LIMITED( 智文藥房 )</companyName>
+    <companyAddress>SHOP 2-3, FU HO BUILDING, 3-7 KAU YUK ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>28335880</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHI SHING DISPENSARY( 志成大葯房 )</companyName>
+    <companyAddress>SHOP A, G/F &amp; COCKLOFT, 138 HOI PA STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24223288</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHI SHING DISPENSARY O/B CHI SHING DISPENSARY LIMITED( 志成大藥房 )</companyName>
+    <companyAddress>G/F, SHING ON BUILDING, 46 HAM TIN STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>26124532</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHI SHING DISPENSARY O/B FLYING ROSS LIMITED( 志成大藥房 )</companyName>
+    <companyAddress>SHOP 1, G/F &amp; M/F, DUNG FAT MANSION, 10-20 TAI HO ROAD,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>25169919</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHINA DISPENSARY O/B PROFIT WINNER INC LIMITED( 中國藥房 )</companyName>
+    <companyAddress>FLAT 57-59, G/F, BLOCK B, WALTON ESTATE, 343 CHAI WAN ROAD,CHAI WAN,HK</companyAddress>
+    <district>CHAI WAN</district>
+    <telNo>28960016</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHINA DISPENSARY O/B VAST GENESIS LIMITED( 中國藥房 )</companyName>
+    <companyAddress>SHOP NOS. 22 &amp; 42, G/F, HARMONY GARDEN, 9 SIU SAI WAN ROAD,CHAI WAN,HK</companyAddress>
+    <district>CHAI WAN</district>
+    <telNo>26688152</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHING NOK DISPENSARY LIMITED( 晴諾藥房有限公司 )</companyName>
+    <companyAddress>G/F, 273 SHA TSUI ROAD,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>2426 6888</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHIU CHOW DISPENSARY LIMITED( 潮州大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 5 &amp; 6, G/F, 18-20 MONGKOK ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23946143</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHIU CITY DISPENSARY LIMITED( 潮城大藥房有限公司 )</companyName>
+    <companyAddress>GROUND FLOOR &amp; COCKLOFT, NOS. 27-29 NGA TSIN WAI ROAD,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>2383 2881</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHIU LUEN DISPENSARY O/B UPWARD BILLION LIMITED( 潮聯藥房 )</companyName>
+    <companyAddress>G/F, 243 TO KWA WAN ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>23823616</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHOI WAN DISPENSARY O/B CHOI WAN MEDICINE CO LTD( 彩運西藥房 )</companyName>
+    <companyAddress>SHOP A308, CHOI WAN SHOPPING CENTRE (PHASE 2), CHOI WAN (I) ESTATE,NGAU CHI WAN,KLN</companyAddress>
+    <district>NGAU CHI WAN</district>
+    <telNo>27596468</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHONG SHING DISPENSARY O/B CHONG SHING MEDICINE LIMITED( 創盛中西大藥房 )</companyName>
+    <companyAddress>SHOP D, G/F, 655 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>2520 0663</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUEN CHEONG DISPENSARY O/B MACRO VICTOR LIMITED( 全昌藥房 )</companyName>
+    <companyAddress>SHOP 4, G/F, WELLAND BUILDING, 368 QUEEN&apos;S ROAD CENTRAL,SHEUNG WAN,HK</companyAddress>
+    <district>SHEUNG WAN</district>
+    <telNo>28512839</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUEN FUNG DISPENSARY LIMITED( 銓豐大藥房有限公司 )</companyName>
+    <companyAddress>SHOP N61B, MOUNT STERLING MALL, 10-16 LAI WAN ROAD, MEI FOO SUN CHUEN,MEI FOO,KLN</companyAddress>
+    <district>MEI FOO</district>
+    <telNo>22434511</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUN HING DISPENSARY O/B CHUN HING 2005 DEVELOPMENT LIMITED( 振興中西藥房 )</companyName>
+    <companyAddress>G/F, 174 SHAU KEI WAN ROAD,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>25689628, 25689082</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUN ON DISPENSARY COMPANY LIMITED( 俊安西藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 4, 121 TUNG CHOI STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23972982</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUN SANG DISPENSARY( 俊生中西藥房 )</companyName>
+    <companyAddress>SHOP NO. 2, G/F, QUEEN&apos;S HILL SHOPPING CENTRE, QUEEN&apos;S HILL ESTATE, FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>26612133</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUN WANG DISPENSARY O/B WING WAH MEDICINE (HONG KONG) LIMITED( 駿宏參茸中西藥房 )</companyName>
+    <companyAddress>SHOP NO. SG24, T TOWN SOUTH, TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>22531008</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUNG CHING DISPENSARY LTD( 中正葯房(有限公司) )</companyName>
+    <companyAddress>UNITS 801-803, 805-813, 815-820, 8/F, BLOCK B, REGENT CENTRE, 70 TA CHUEN PING STREET,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>37608300</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUNG SHING DISPENSARY LIMITED( 忠誠大藥房有限公司 )</companyName>
+    <companyAddress>SHOP B, G/F, YUE MAN MANSION, 304-308 NGAU TAU KOK ROAD,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>27631939</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUNG SHUN DISPENSARY O/B CHUNG SHUN DRUGSTORE LIMITED( 忠信葯房 )</companyName>
+    <companyAddress>G/F &amp; M/F, NO. 36 WUHU STREET &amp; M/F &amp; REAR PORTION, NO. 38 WUHU STREET,HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>23301661</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUNG TAI DISPENSARY O/B SUPER STAR INVESTMENT LIMITED( 中大西葯房 )</companyName>
+    <companyAddress>G/F, 107 HIP WO STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>23459919</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CHUNG WAH PHARMACY LIMITED( 中華中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP L2, FUNG YUEN BUILDING, 388 SHAU KEI WAN ROAD,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>25604127</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CIVIL HEALTH SOCIETY ASSOCIATION PHARMACY O/B CIVIL HEALTH SOCIETY ASSOCIATION LIMITED( 社康藥房 )</companyName>
+    <companyAddress>SHOP N70A B C D , PHASE 7, MOUNT STERLING MALL, MEI FOO SUN CHUEN, MEI FOO,KLN</companyAddress>
+    <district>MEI FOO</district>
+    <telNo>2762 9228</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CLOVER DISPENSARY( 高華大葯房 )</companyName>
+    <companyAddress>G/F, 695 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23934561, 23952647</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CMHHK PHARMACY O/B HKBU CHINESE MEDICINE HOSPITAL COMPANY LIMITED( 香港中醫醫院大藥房 )</companyName>
+    <companyAddress>ZONE B AND PORTION OF ZONE A, WESTERN MEDICINE PHARMACY, G/F, THE CHINESE MEDICINE HOSPITAL OF HONG KONG, 1 PAK SHING KOK ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>3121 3121</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>COMEWELL PHARMACY O/B COMEWELL PHARMACY LIMITED( 康城西藥房 )</companyName>
+    <companyAddress>FLAT B, G/F, LIN FAI HOUSE, 116 HOI PA STREET, 32-34  CHUEN LUNG STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>26151030</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CONRICH PHARMACY LIMITED( 康富中西大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 272 KI LUNG STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23181226</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CONROY P+C PHARMACY O/B HUGE TOP CORPORATION LIMITED( 康萊 )</companyName>
+    <companyAddress>FLAT 116, 1/F, FU TUNG PLAZA, FU TUNG ESTATE, 6 FU TUNG STREET,TUNG CHUNG,NT</companyAddress>
+    <district>TUNG CHUNG</district>
+    <telNo>39252038</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CONROY PHARMACY O/B GLOBAL PRECISE PRODUCTS TRADING CO., LIMITED( 康萊 )</companyName>
+    <companyAddress>SHOP 51, G/F, SAI KUNG COURT, 22-40 FUK MAN ROAD,SAI KUNG,NT</companyAddress>
+    <district>SAI KUNG</district>
+    <telNo>31059966</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CUHK MEDICAL CENTRE O/B CUHK MEDICAL CENTRE LIMITED( 香港中文大學醫院 )</companyName>
+    <companyAddress>G/F, OUTPATIENT PHARMACY, 9 CHAK CHEUNG STREET,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>39466413</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>CYCLOTRON PHARMACEUTICAL CENTRE O/B ST. TERESA&apos;S HOSPITAL( 聖德肋撒醫院迴旋加速器藥物合成中心 )</companyName>
+    <companyAddress>G/F &amp; 1/F, SOUTH WING, 327 PRINCE EDWARD ROAD,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>22003182</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DAN DAN HEALTH O/B DAN DAN MALL LIMITED( 丹尼 )</companyName>
+    <companyAddress>SHOP NO. 24 &amp; 42A, LEVEL 3, SHATIN PLAZA, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26281028</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DAN DAN HEALTH O/B DAN DAN MALL LIMITED( 丹尼 )</companyName>
+    <companyAddress>SHOP A067, LEVEL 1, UPTOWN PLAZA, TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26501221</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DANDAN O/B DAN DAN HEALTH (WHAMPOA) LIMITED( 丹尼 )</companyName>
+    <companyAddress>FLAT G8A&amp;8C, G/F, AMAZING WORLD (SITE1) THE WHAMPOA, HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>2880 0219</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DANIEL PHARMACY LIMITED( 盈富藥房有限公司 )</companyName>
+    <companyAddress>SHOP 46, CHEERFUL GARDEN, SIU SAI WAN,HK</companyAddress>
+    <district>SIU SAI WAN</district>
+    <telNo>25050811</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DIAMOND HILL FAMILY PHARMACY O/B CHRISTIAN FAMILY SERVICE CENTRE( 鑽石山家庭藥房 )</companyName>
+    <companyAddress>SHOP 1A, MAXGRAND PLAZA, 3 TAI YAU STREET,SAN PO KONG,KLN</companyAddress>
+    <district>SAN PO KONG</district>
+    <telNo>25712528</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DO ON (F. W.) DISPENSARY LIMITED( 道安(富榮)藥房有限公司 )</companyName>
+    <companyAddress>FLAT C41A, 1/F, KINGSWOOD RICHLY PLAZA, 1 TIN WU ROAD,TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>24450382</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DO ON (F. W.) DISPENSARY O/B DO ON (F. W.) DISPENSARY LIMITED( 道安(富榮)藥房 )</companyName>
+    <companyAddress>SHOP 223-224, 2/F, TIN CHAK SHOPPING CENTRE, TIN CHAK ESTATE, TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>24863928</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DRAGON PHARMACY COMPANY LIMITED( 金龍大藥房有限公司 )</companyName>
+    <companyAddress>SHOP A-B, G/F, NO.186 APLIU STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>21421133</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>DUN HING DISPENSARY O/B SUNNY TALENT TRADING LIMITED( 登興大藥房 )</companyName>
+    <companyAddress>SHOP NO. A, G/F, 25-27 WOOSUNG STREET,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>28990428</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>E-CARE DISPENSARY O/B E-CARE HOLDINGS LIMITED( 卓凱中西大藥房 )</companyName>
+    <companyAddress>SHOP NO. 4, G/F, SUN CHUI SHOPPING CENTRE, TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>23259388</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EAGLE DISPENSARY LIMITED( 大鵬藥房有限公司 )</companyName>
+    <companyAddress>SHOP C, G/F, 1-7 LUEN ON STREET,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>25514048</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EAST OCEAN PHARMACY LIMITED( 東海中西藥房有限公司 )</companyName>
+    <companyAddress>FLAT/RM 103, SHUI CHUEN O PLAZA, SHUI CHUEN O ESTATE, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>24395052</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EASTLE DISPENSARY LIMITED( 東城藥房有限公司 )</companyName>
+    <companyAddress>SHOP 215, EAST POINT CITY, 8 CHUNG WA ROAD,HANG HAU,NT</companyAddress>
+    <district>HANG HAU</district>
+    <telNo>35291388</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EASTLE DISPENSARY O/B EASTLE DISPENSARY LIMITED( 東城藥房 )</companyName>
+    <companyAddress>SHOP NO. G11 AND A8 ON G/F, TAI ON BUILDING, NOS. 57-87 SHAU KEI WAN ROAD,SAI WAN HO,HK</companyAddress>
+    <district>SAI WAN HO</district>
+    <telNo>35800608</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EC PHARMACY COMPANY LIMITED( 大師藥房有限公司 )</companyName>
+    <companyAddress>SHOP NOS. 215 &amp; 216, LEVEL 2, CHELSEA HEIGHTS , 1 SHEK PAI TAU PATH,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>31623066</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EUROMED DISPENSARY COMPANY LIMITED( 歐冠大藥房有限公司 )</companyName>
+    <companyAddress>SHOP NOS. 35-36, OCEAN WALK , 168-236 WU CHUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>26909096</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EVER SUCCESS DISPENSARY LIMITED( 峻業藥房有限公司 )</companyName>
+    <companyAddress>G/F &amp; COCKLOFT, 50 BELCHER&apos;S STREET,KENNEDY TOWN,HK</companyAddress>
+    <district>KENNEDY TOWN</district>
+    <telNo>23772889</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EVER-BEST DRUG STORE O/B SINO GLAMOUR LIMITED( 藝海蔘茸西藥房 )</companyName>
+    <companyAddress>G/F, FUNG WONG NEW VILLAGE, 16 WAN FUNG STREET,WONG TAI SIN,KLN</companyAddress>
+    <district>WONG TAI SIN</district>
+    <telNo>23276245</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>EVERGREEN PHARMACY (WONG TAI SIN SHOP) O/B WAI KEE INC LIMITED( 松悦藥房 (黃大仙店) )</companyName>
+    <companyAddress>SHOP NO.7, GROUND FLOOR, PROFIT MANSION, 23 FEI FUNG STREET,WONG TAI SIN,KLN</companyAddress>
+    <district>WONG TAI SIN</district>
+    <telNo>2610 1775</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FAMOUS PHARMACY LIMITED( 信譽藥房有限公司 )</companyName>
+    <companyAddress>SHOP D, GROUND FLOOR, LUEN WAI APARTMENT, 136 BELCHER&apos;S STREET,KENNEDY TOWN,HK</companyAddress>
+    <district>KENNEDY TOWN</district>
+    <telNo>23892328</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FAMOUS UNIVERSAL PHARMACY LIMITED( 信譽環球藥房有限公司 )</companyName>
+    <companyAddress>G/F, 21 KUK TING STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24784868</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FANDA O/B HEALTH GUARD PHARMACY LIMITED( 達成 )</companyName>
+    <companyAddress>SHOP B2, G/F, GOLDEN CROWN COURT, NOS. 66-70 NATHAN ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23012872, 23668337,</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FANDA PERFUME CO LTD( 達成香水有限公司 )</companyName>
+    <companyAddress>SHOP B, G/F, WORLD WIDE HOUSE , 19 DES VOEUX ROAD CENTRAL,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>25266623</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FANDA PERFUME CO LTD( 達成香水有限公司 )</companyName>
+    <companyAddress>SHOP 7, G/F, MIRADOR MANSION , 60A NATHAN ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23666617</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FIRST-PRO PHARMACY AND HEALTH CENTER LIMITED( 一寶藥房及保健中心有限公司 )</companyName>
+    <companyAddress>SHOP 1, G/F, CHEUNG FAT BUILDING, 32C YU KING SQUARE,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24422208</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FOOK HING DISPENSARY O/B FOOK HING SHING COMPANY LIMITED( 福興大藥房 )</companyName>
+    <companyAddress>SHOP G181A, G/F, AMOY GARDENS PHASE II, 77 NGAU TAU KOK ROAD,KOWLOON BAY,KLN</companyAddress>
+    <district>KOWLOON BAY</district>
+    <telNo>23888502</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FORTUNE PHARMACY O/B H &amp; O BUMPER LIMITED( 富豐大藥房 )</companyName>
+    <companyAddress>G/F , 48 BELCHER&apos;S STREET,KENNEDY TOWN,HK</companyAddress>
+    <district>KENNEDY TOWN</district>
+    <telNo>28167003</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU DA PHARMACY LIMITED( 富大西藥房有限公司 )</companyName>
+    <companyAddress>G/F, LUEN HONG BUILDING, 320 KI LUNG STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23886102</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU GOLD PHARMACY COMPANY LIMITED( 富高西藥房有限公司 )</companyName>
+    <companyAddress>SHOP 3, G/F, PUI KAM HOUSE, NOS. 106/112 KWONG FUK ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>27565868</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU HONG DISPENSARY GROUP LIMITED( 富康中西藥房集團有限公司 )</companyName>
+    <companyAddress>SHOP 516, 5/F, TSZ WAN SHAN SHOPPING CENTRE, 23 YUK WAH STREET,TSZ WAN SHAN,KLN</companyAddress>
+    <district>TSZ WAN SHAN</district>
+    <telNo>34869966</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU MAN DISPENSARY LIMITED( 富民大葯房有限公司 )</companyName>
+    <companyAddress>SHOP 2 O, LEVEL 4, SCENEWAY GARDEN, SCENEWAY PLAZA, 8 SCENEWAY ROAD,LAM TIN,KLN</companyAddress>
+    <district>LAM TIN</district>
+    <telNo>2111 1608</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU MING DISPENSARY O/B BEST HILL HOLDINGS LIMITED( 富明西藥房 )</companyName>
+    <companyAddress>SHOP A , G/F , 265-267 YU CHAU STREET ,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>27083318</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU MING DISPENSARY O/B BRILLIANT MEDAL LIMITED( 富明西藥房 )</companyName>
+    <companyAddress>G/F, 308 CASTLE PEAK ROAD,CHEUNG SHA WAN,KLN</companyAddress>
+    <district>CHEUNG SHA WAN</district>
+    <telNo>27259693</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU MING DISPENSARY O/B FORTUNE DEVELOPMENT HOLDINGS LIMITED( 富明西藥房 )</companyName>
+    <companyAddress>SHOP 2, G/F, 83 WAN CHAI ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>28388872</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU MING DISPENSARY O/B FU SHING INVESTMENT (H.K.) LIMITED( 富明中西藥房 )</companyName>
+    <companyAddress>SHOP A, G/F, LAI MING HOUSE, 54-58 TAI WAI ROAD,TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>26998482</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU ON PHARMACY LIMITED( 富安西葯房有限公司 )</companyName>
+    <companyAddress>G/F, 19 ARGYLE STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23819577</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU TAI DISPENSARY LIMITED( 富泰藥房有限公司 )</companyName>
+    <companyAddress>GROUND FLOOR AND COCKLOFT OF NO. 24 CENTRE STREET,SAI YING PUN,HK</companyAddress>
+    <district>SAI YING PUN</district>
+    <telNo>27839988</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU TAI DISPENSARY LIMITED( 富泰藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 2 ON GROUND FLOOR, HUNG YAT BUILDING, NOS. 11, 11A, 13 &amp; 13A NORTH POINT ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>25100551</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU WAH DISPENSARY LIMITED( 富華西藥房有限公司 )</companyName>
+    <companyAddress>G/F, 141 KWEILIN STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23876282</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU YEE PHARMACY LIMITED( 富怡藥房有限公司 )</companyName>
+    <companyAddress>SHOP 52 &amp; 53, G/F, CHEERFUL GARDEN , 23 SIU SAI WAN ROAD,SIU SAI WAN,HK</companyAddress>
+    <district>SIU SAI WAN</district>
+    <telNo>3598 8982</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FU YU PHARMACY LIMITED( 富裕中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 1A, G/F, NO. 83 WAN CHAI ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>28611885</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FULL DA PHARMACY CO., LIMITED( 富達藥房有限公司 )</companyName>
+    <companyAddress>SHOP NOS. F124 &amp; F125A, 1/F, NAM CHEONG PLACE, FU CHEONG ESTATE, SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>28660328</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FULL HONG PHARMACY O/B MILLION EARN (HONG KONG) LIMITED( 富康大藥房 )</companyName>
+    <companyAddress>GROUND FLOOR INCLUDING COCKLOFT, 17 STONE NULLAH LANE,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>28920411</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FUNG SANG PHARMACY O/B MUN YU DRUG CO LIMITED( 豐笙藥房 )</companyName>
+    <companyAddress>SHOP E, G/F &amp; MEZZANINE FLOOR, HUNG HUM MANSION, NO 46,46A,48,50,52,54,56 AND 56A WUHU STREET,HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>35639095</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FUNG TAT DISPENSARY (HONG KONG) COMPANY LIMITED( 豐達西葯房(香港)有限公司 )</companyName>
+    <companyAddress>SHOP 22, G/F, YICK FAT BUILDING, 6 YAU MAN STREET,QUARRY BAY,HK</companyAddress>
+    <district>QUARRY BAY</district>
+    <telNo>25637968</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FUNG TAT DISPENSARY COMPANY LIMITED( 豐達西藥房有限公司 )</companyName>
+    <companyAddress>SHOP B2 &amp; C1, G-12, G/F, 79 SHAUKIWAN ROAD,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>28859321</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>FUXING SHUNXI PHARMACY COSMETICS COMPANY LIMITED( 福興順西藥房化妝品有限公司 )</companyName>
+    <companyAddress>FLAT/RM 202-3, 2/F, THE ARLES, 1 AU PUI WAN STREET,FO TAN,NT</companyAddress>
+    <district>FO TAN</district>
+    <telNo>28810960</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GLENEAGLES DISPENSARY O/B GHK HOSPITAL LIMITED( 港怡藥房 )</companyName>
+    <companyAddress>G/F , TOWER A, GLENEAGLES HOSPITAL HONG KONG, 1 NAM FUNG PATH,WONG CHUK HANG,HK</companyAddress>
+    <district>WONG CHUK HANG</district>
+    <telNo>31539046</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GLOBAL MEDICAL SOLUTIONS HONG KONG LIMITED( 香港新吉美碩股份有限公司 )</companyName>
+    <companyAddress>UNIT 11-12, 18/F, WAH WAI CENTRE, 38-40 AU PUI WAN STREET,FO TAN,NT</companyAddress>
+    <district>FO TAN</district>
+    <telNo>25629516</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GLOBAL PHARMACY LIMITED( 仁安葯房有限公司 )</companyName>
+    <companyAddress>GROUND FLOOR &amp; COCKLOFT OF POTTINGER HOUSE, NO. 26 POTTINGER STREET,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>31840623</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GODWELL DISPENSARY &amp; COSMETIC LIMITED( 金英化粧葯房有限公司 )</companyName>
+    <companyAddress>G/F, JOHNSON CENTRE, NO. 13 HAU FOOK STREET,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23666094</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GOLDEN FAME DISPENSARY LIMITED( 金譽西藥房有限公司 )</companyName>
+    <companyAddress>SHOP A117, UG/F, CHOI WAN SHOPPING CENTRE, PHASE 2, 45 CLEAR WATER BAY ROAD,NGAU CHI WAN,KLN</companyAddress>
+    <district>NGAU CHI WAN</district>
+    <telNo>27892182</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GOLDEN PEAK PHARMACY O/B GOLDEN PEAK PHARMACY LIMITED( 高峰藥房 )</companyName>
+    <companyAddress>SHOP A2, G/F, 89 SAI YEE STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>28860728</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GOLDEN STAR DISPENSARY LIMITED( 金星西藥房有限公司 )</companyName>
+    <companyAddress>G/F, 232 SHAU KEI WAN ROAD,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>25692525</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GOOD VIEW DISPENSARY O/B HONEST 2000 LIMITED( 永佳大藥房 )</companyName>
+    <companyAddress>G/F, 126 PEI HO STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>27294646</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GRAND ROYAL DISPENSARY O/B GRAND ROYAL DISPENSARY LIMITED( 尚御藥房 )</companyName>
+    <companyAddress>SHOP NOS. 338 AND 340, THIRD FLOOR , CHOI CHU HOUSE, CHOI YUEN ESTATE, CHOI YUEN ROAD,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>31240238</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>GREAT PHARMACY LIMITED( 宏鍵藥房有限公司 )</companyName>
+    <companyAddress>SHOP 26, LEVEL 1, LUNG FUNG GARDEN, NO. 33 LUNG SUM AVENUE,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>28400223</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>H.K.S.K.H. LADY MACLEHOSE COMMUNITY PHARMACY O/B H.K.S.K.H. LADY MACLEHOSE CENTRE( 慈惠社區藥房 )</companyName>
+    <companyAddress>COMMUNITY PHARMACY, PORTION OF GROUND FLOOR, KWAI WAH BUILDING, 11 TAI LOONG STREET,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>26191903</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>H2 PHARMACY O/B HEALTHVISION (ASIA) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 103D, 1/F, STAR HOUSE, NO. 3 SALISBURY ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>31519888</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HANG LEE DISPENSARY( 恒利大藥房 )</companyName>
+    <companyAddress>SHOP 232-233, 2/F, SAND MARTIN HOUSE, SHA KOK ESTATE , 5 SHA KOK STREET,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26477112</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HANG SHING DISPENSARY &amp; COSMETICS LIMITED( 恒誠大藥房化粧品有限公司 )</companyName>
+    <companyAddress>PORTION OF SHOP C &amp; D (SHOP 2), G/F, CHEONG LING MANSION, 3-13  NULLAH ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>26285118</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HANG SHING DISPENSARY LIMITED( 亨城大藥房有限公司 )</companyName>
+    <companyAddress>G/F, NO. 27 MONGKOK ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23926863</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HANG SHUN PHARMACY O/B ELITE FOCUS INTERNATIONAL LIMITED( 恒信大藥房 )</companyName>
+    <companyAddress>G/F, 7B O&apos;BRIEN ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>25743962</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HANG WAI PHARMACY O/B UNITED PEARL LIMITED( 恒威大藥房 )</companyName>
+    <companyAddress>G/F, 64 CHUEN LUNG STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24050087</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HAPPINESS DISPENSARY O/B NEW WINS FUN LIMITED( 幸福中西大藥房 )</companyName>
+    <companyAddress>G/F, YUEN KING BUILDING, NO. 51A SHAN TUNG STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23548288</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HARMONIHEALTH COMMUNITY PHARMACY O/B HONG KONG CHRISTIAN SERVICE ( 香港基督教服務處融健社區藥房 )</companyName>
+    <companyAddress>1/F, 33 GRANVILLE ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>2731 6217</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTH - MED PHARMACY( 健康百葯葯房 )</companyName>
+    <companyAddress>SHOP A, G/F, NO. 1 SAN LOK STREET,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>21450016</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTH CARE DISPENSARY COMPANY LIMITED( 健怡康藥房有限公司 )</companyName>
+    <companyAddress>G/F, NO. 1069 CANTON ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>31885572</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTH CONNECT O/B SOUTH KWAI CHUNG SOCIAL SERVICE( 匯健 )</companyName>
+    <companyAddress>NO.5, G/F, LOK KING HOUSE, LAI KING ESTATE, KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>24922998</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTH IN ACTION LIMITED( 醫護行者有限公司 )</companyName>
+    <companyAddress>ROOM 901 &amp; 902, MILLENNIUM TRADE CENTRE, 54-56 KWAI CHEONG ROAD,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>36129515</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTH PEACE PHARMACY O/B ULTRA ELEGANT LIMITED( 德康大藥房 )</companyName>
+    <companyAddress>SHOP 3 &amp; 4 ON G/F, 99 HENNESSY ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>39043577</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTH UNION COMMUNITY PHARMACY O/B HONG KONG FEDERATION OF TRADE UNIONS WORKERS&apos; MEDICAL CLINICS ( 康盈坊社區藥房 )</companyName>
+    <companyAddress>UNIT B1, G/F, FOU WAH CENTRE, 210 CASTLE PEAK ROAD,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>2457 0811</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTHCARE PHARMACY (CHAIN) CO LIMITED( 寶健大藥房(連鎖)有限公司 )</companyName>
+    <companyAddress>SHOP NG07, G/F, COMM/CAR PARK BLK (T TOWN NORTH), TIN YUET ESTATE, 33 &amp; 39 TIN WAH ROAD,TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>23238232</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTHCARE PHARMACY (HK) CO LIMITED( 寶健大藥房(香港)有限公司 )</companyName>
+    <companyAddress>SHOP NO. 139, +WOO PHASE 1, 12-18 TIN YAN ROAD,TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>23232032</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTHCARE PHARMACY (SHATIN) CO LIMITED( 寶健大藥房(集團)有限公司 )</companyName>
+    <companyAddress>SHOPS NOS. 342, 342A &amp; 342B, ON LEVEL 3, MA ON SHAN PLAZA, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>23232920</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTHCARE PHARMACY CO LIMITED( 寶健大藥房有限公司 )</companyName>
+    <companyAddress>SHOP A19-A21, G/F, KINGSWOOD RICHLY PLAZA , 1 TIN WU ROAD,TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>24465173</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTHNET DISPENSARY O/B HEALTHNET MEDICINE COMPANY LIMITED( 康福中西藥房 )</companyName>
+    <companyAddress>NO. 15 , G/F, UNITED BUILDING, 7 WU KWONG STREET,HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>23339461</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HEALTHY PHARMACY CO. LIMITED( 怡康藥房有限公司 )</companyName>
+    <companyAddress>SHOP 1, G/F, TUNG CHEONG BUILDING, 59B ON NING ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24792092</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HENG HING DISPENSARY O/B BEST TREE LIMITED( 恒興中西藥房 )</companyName>
+    <companyAddress>SHOP 2-3, G/F &amp; COCKLOFT, KWONG WAH PLAZA, 11 TAI TONG ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24433926</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HING SHING DISPENSARY( 興盛中西藥房 )</companyName>
+    <companyAddress>FLAT S119, CHUK YUEN PLAZA, CHUK YUEN SOUTH ESTATE, WONG TAI SIN,KLN</companyAddress>
+    <district>WONG TAI SIN</district>
+    <telNo>23260671</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HING SHING DISPENSARY COMPANY LIMITED( 興盛大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 141 HIP WO STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>23443473</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HING WAH DISPENSARY COMPANY LIMITED( 興華中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 123 &amp; 128, 1/F, CHUNG ON SHOPPING CENTRE, CHUNG ON ESTATE, MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>28862123</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HKBH EAST KOWLOON COMMUNITY PHARMACY O/B HONG KONG BAPTIST HOSPITAL( 浸信會東九龍社區藥房 )</companyName>
+    <companyAddress>2/F, HKBH EAST KOWLOON MEDICAL CENTRE, 8 YAN YIP STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>2339 5992</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HKSH EASTERN MEDICAL CENTRE LIMITED( 養和東區醫療中心有限公司 )</companyName>
+    <companyAddress>6/F, TSAO YIN KAI BLOCK, 3 A KUNG NGAM VILLAGE ROAD,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>29171000</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HKSH EMC PHARMACY LIMITED( 養和東區醫療中心藥房有限公司 )</companyName>
+    <companyAddress>6F, 5 A KUNG NGAM VILLAGE ROAD,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>29171186</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HKUMED COMMUNITY PHARMACY( 香港大學社區藥房 )</companyName>
+    <companyAddress>ROOM 250-254, 2/F, ACADEMIC BUILDING, 3 SASSOON ROAD,POK FU LAM,HK</companyAddress>
+    <district>POK FU LAM</district>
+    <telNo>39102232</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HOI HUI DISPENSARY LIMITED( 凱滙中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP 1C1, 1/F, YUE MAN SQUARE, 33 HIP WO STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>29509035</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HOLISTIC WELLNESS COMMUNITY PHARMACY O/B UNITED CHRISTIAN NETHERSOLE COMMUNITY HEALTH SERVICE OF THE UNITED CHRISTIAN MEDICAL SERVICE( 薈心社區藥房 )</companyName>
+    <companyAddress>UNITS 01 ON 23/F, CROCODILE CENTER, 79 HOI YUEN ROAD,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>3188 0395</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HON HING DISPENSARY COMPANY LIMITED( 漢興西藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 103, LEVEL 1, METROPOLIS PLAZA, NO. 8 LUNG WAN STREET,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>24818128</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HON HING PHARMACY COMPANY LIMITED( 漢興中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 005-008, G/F, ZONE A, TAI PO MEGA MALL, 9 ON PONG ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26667156</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HON SHING BIRDS NEST DISPENSARY O/B HON SHING MEDICINE CO LIMITED( 漢城燕窩中西藥房 )</companyName>
+    <companyAddress>SHOP NOS. 11 &amp; 12, G/F, EIGHTLAND GARDENS, 2 ON CHEE ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26669418</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HON SHING PHARMACY COMPANY LIMITED( 漢城西藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 102, LEVEL 1, METROPOLIS PLAZA, NO. 8 LUNG WAN STREET,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26339061, 26339062</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONEST WIDE DISPENSARY( 浩華大藥房 )</companyName>
+    <companyAddress>SHOP 6 &amp; 18, G/F, KING LAND APARTMENTS , 737-741C NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23097790</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONESTY . ROYAL DISPENSARY O/B A WORLD TRADING LIMITED( 誠‧御藥房 )</companyName>
+    <companyAddress>SHOP NO. 103, 5/F, TSUI LAM SQUARE, TSUI LAM ESTATE, NO. 11 TSUI LAM ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>23602229</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG KIN DISPENSARY LIMITED( 康健西藥房有限公司 )</companyName>
+    <companyAddress>GROUND FLOOR, 244 CHEUNG SHA WAN ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>27084338</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG KONG CYCLOTRON LABORATORIES LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>FLAT G13, G/F, BIOTECH CENTRE 2, 11 SCIENCE PARK WEST AVENUE, PHASE 2, HK SCIENCE PARK,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>23320989</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG KONG CYCLOTRON LABORATORIES LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>ROOM G12, G/F, BIOTECH CENTRE 2, 11 SCIENCE PARK WEST AVENUE, PHASE 2,  HONG KONG SCIENCE PARK,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>2332 0989</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG KONG FAMILY COMMUNITY PHARMACY O/B HONG KONG FAMILY COMMUNITY PHARMACY LIMITED( 香港家庭社區藥房 )</companyName>
+    <companyAddress>ROOM 1501-02, 15/F, OFFICE TOWER TWO, GRAND PLAZA, 625 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>5305 7031</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG KONG PHARMA (FORTRESS HILL) O/B 8 LINKS CONSULTANCY LIMITED( 香港藥舍 (炮台山) )</companyName>
+    <companyAddress>2B, 2/F, CONCORD COMMERCIAL BUILDING, 157 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>3480 2948</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG KONG PHARMA (MEI LAM) O/B HONG KONG SOCIAL ENTERPRISE PHARMA LIMITED( 香港藥舍 (美林) )</companyName>
+    <companyAddress>SHOP NO. 33, G/F, MEI LAM SHOPPING CENTRE, MEI LAM ESTATE, NO. 30 MEI TIN ROAD,TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>3104 2932</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG KONG SANATORIUM &amp; HOSPITAL LIMITED( 香港養和醫院有限公司 )</companyName>
+    <companyAddress>PORTIONS OF B1/F, G/F, 2/F AND 5/F, LI SHU PUI BLOCK, HONG KONG SANATORIUM &amp; HOSPITAL, 2 &amp; 4 VILLAGE ROAD,HAPPY VALLEY,HK</companyAddress>
+    <district>HAPPY VALLEY</district>
+    <telNo>28358822</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG KONG SANATORIUM &amp; HOSPITAL LIMITED( 香港養和醫院有限公司 )</companyName>
+    <companyAddress>PORTIONS OF 5/F, CENTRAL BLOCK, 4/F, LI SHU PUI BLOCK PHASE 2 &amp; ANNEX, 2 &amp; 4  VILLAGE ROAD,HAPPY VALLEY,HK</companyAddress>
+    <district>HAPPY VALLEY</district>
+    <telNo>25720211, 28358822,</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG LING PHARMACY O/B MAN CHI TONG LIMITED( 康寧中西藥房 )</companyName>
+    <companyAddress>G/F, 104A, 106, 106A PRINCE EDWARD ROAD WEST,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>27126323</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG NING PHARMACY O/B HONG NING MEDICINE LIMITED( 康寧大藥房 )</companyName>
+    <companyAddress>G/F, 541 LOCKHART ROAD,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>23800663</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG SHING DISPENSARY O/B UNITED WORLD INVESTMENT LIMITED( 康盛西藥房 )</companyName>
+    <companyAddress>SHOP A, G/F, NO. 17 WAI YI STREET,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26532346</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG TAT MEDICINE COMPANY LIMITED( 康達中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP G10, G/F, CHING TIN SHOPPING CENTRE, CHING TIN ESTATE, YAN PO ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>98049520</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG TAT PHARMACY O/B TONG REN GUO YAO TANG MEDICINES LIMITED( 康達中西大藥房 )</companyName>
+    <companyAddress>G/F, NO.71 ARGYLE STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>92200097</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONG WAN GINSENG DRIED SEAFOOD DISPENSARY( 槺弘蔘茸海味中西藥房 )</companyName>
+    <companyAddress>SHOP S78A, G/F, SUNSHINE CITY MARKET , MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>26309329</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONOR CITY HK PHARMACY LIMITED( 名城香港藥房有限公司 )</companyName>
+    <companyAddress>G/F, 71 FAU TSOI STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>23692811</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HONOUR DISPENSARY O/B FAME SPREAD CORPORATION LIMITED( 誠信大藥房 )</companyName>
+    <companyAddress>SHOP B, GROUND FLOOR AND BASEMENT, NOS. 71 &amp; 73 MA TAU WAI ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>23304628</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HUMANITY PHARMACY LTD( 未有登記中文名稱 )</companyName>
+    <companyAddress>G/F, 57 IVY STREET,TAI KOK TSUI,KLN</companyAddress>
+    <district>TAI KOK TSUI</district>
+    <telNo>23969334</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HUNG WAN DISPENSARY LIMITED( 鴻運大藥房有限公司 )</companyName>
+    <companyAddress>SHOP E, G/F, WEI SHUN MANSION, 50-58 TSEUK LUK STREET,SAN PO KONG,KLN</companyAddress>
+    <district>SAN PO KONG</district>
+    <telNo>23208861</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HUNG WAN DISPENSARY O/B BEST TOPWELL LIMITED( 鴻運中西大藥房 )</companyName>
+    <companyAddress>SHOP C, GROUND FLOOR, PAT CHUN MANSION, 717 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23974468</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HUNG WAN MEDICINE DISPENSARY LIMITED( 鴻運中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOP D &amp; E, G/F, TONG AN MANSION, 62-64 TSEUK LUK STREET,SAN PO KONG,KLN</companyAddress>
+    <district>SAN PO KONG</district>
+    <telNo>2320 9288 / 98426635</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>HUNG WAN PHARMACY O/B HUNG WAN MEDICAL LIMITED( 洪運中西藥房 )</companyName>
+    <companyAddress>SHOP 3, G/F, HUNG FUK SHOPPING CENTRE, HUNG FUK ESTATE, HUNG YUEN ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>22951899</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>J11 DISPENSARY O/B SELF RISE LIMITED( 長隴藥房 )</companyName>
+    <companyAddress>UNIT A1-A3, G/F, ON WAH INDUSTRIAL BUILDING, 41-43 AU PUI WAN STREET,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>27620222</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>JACKSON PHARMACY O/B WISDOM INVESTMENT LIMITED( 智生大藥房 )</companyName>
+    <companyAddress>SHOP NO. 78A, G/F, TIN ON HOUSE, SHEK YAM ROAD,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>24218663</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>JOHNSON DISPENSARY LIMITED( 莊生中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP 72, G/F, MELODY GARDEN, 2 WU CHUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24681766</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>JOHNSON PHARMACEUTICAL LIMITED( 莊臣藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. S-101, LEVEL 1, ZONE S, H.A.N.D.S., YAU OI ESTATE, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>39565657</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>JOHNSON PHARMACY O/B FAIR CHANNEL DEVELOPMENT LIMITED( 莊生中西藥房 )</companyName>
+    <companyAddress>ROOM 9, G/F, COMMERCIAL CENTRE, FU HENG ESTATE, TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26605087</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>K.K. DISPENSARY O/B SILVER GLOBE HOLDINGS LIMITED( 高登大藥房 )</companyName>
+    <companyAddress>SHOP C1-C3, G/F, HONLAND BUILDING , 108-118 PRINCE EDWARD ROAD WEST,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23812982</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KA MAN DISPENSARY O/B MODERN VENTURE LIMITED( 嘉文藥房 )</companyName>
+    <companyAddress>G/F, NO. 111 WOO SUNG STREET,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>23745748</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KA TAI DISPENSARY O/B ROSE SUPREME LIMITED( 嘉泰中西大藥房 )</companyName>
+    <companyAddress>SHOP F, G/F, LEE ON BUILDING, 56-62 ARGYLE STREET, 100B &amp; 102 FA YUEN STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23772116</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KA WAH DISPENSARY LIMITED( 嘉華參茸中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 212, 2/F, SIU SAI WAN PLAZA, 10 SIU SAI WAN ROAD,SIU SAI WAN,HK</companyAddress>
+    <district>SIU SAI WAN</district>
+    <telNo>28891832</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KA WAH DISPENSARY O/B KA WAH GINSENG AND DEER HORN DISPENSARY COMPANY LIMITED( 嘉華藥房 )</companyName>
+    <companyAddress>FLAT 146, 1/F, THE LANE, HANG HAU, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>34095163</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAI TAK PHARMACY LIMITED( 啟德中西大藥房有限公司 )</companyName>
+    <companyAddress>FLAT G02, G/F, RETAIL BLOCK, KAI LONG COURT, 18  MUK ON STREET,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>24733688</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAI YUEN DISPENSARY LIMITED( 啟源中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP 214A, KAI TIN SHOPPING CENTRE, KAI TIN ESTATE, LAM TIN,KLN</companyAddress>
+    <district>LAM TIN</district>
+    <telNo>23476281</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM FUNG GINSENG DRIED SEAFOOD DISPENSARY LIMITED( 金峰蔘茸海味中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 7 &amp; 8, G/F, LEI MUK SHUE SHOPPING CENTRE, KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>34469582</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM LUN DISPENSARY COMPANY LIMITED( 金輪中西蔘茸大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 56 PERCIVAL STREET,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>28811706</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM ON DISPENSARY O/B KAM ON MEDICINE CO LIMITED( 金安參茸藥房 )</companyName>
+    <companyAddress>FLAT 230, 232, 2/F, CHEUNG FAT PLAZA, CHEUNG FAT ESTATE, TSING YI,NT</companyAddress>
+    <district>TSING YI</district>
+    <telNo>24341440</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM ON DISPENSARY O/B KAM ON MEDICINE CO LIMITED( 金安參茸藥房 )</companyName>
+    <companyAddress>SHOP B, G/F AND COCKLOFT, WING LEE BUILDING, 54 YUK WAH STREET,TSZ WAN SHAN,KLN</companyAddress>
+    <district>TSZ WAN SHAN</district>
+    <telNo>21947030</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM ON MEDICINE O/B HARVEST PHARMACEUTICAL LIMITED( 金安美藥 )</companyName>
+    <companyAddress>FLAT B, G/F , TUNG LOK BUILDING, NO. 15 KWONG FUK LANE,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>23298586</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM PO DISPENSARY O/B PAN SMART LIMITED( 金寶大葯房 )</companyName>
+    <companyAddress>G/F, 99 BELCHER&apos;S STREET, WEST POINT,KENNEDY TOWN,HK</companyAddress>
+    <district>KENNEDY TOWN</district>
+    <telNo>28196806,</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM SENG DISPENSARY( 錦生大藥房 )</companyName>
+    <companyAddress>G/F, FRONT BLOCK, 50AB PEI HO STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23863547</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM SHING MUN DISPENSARY LIMITED( 金城門中西藥房有限公司 )</companyName>
+    <companyAddress>G/F , YEE SHUEN MANSION, 52 TAI WAI ROAD,TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>26984498</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KAM TAI PHARMACY O/B KAM TAI PHARMACY LIMITED( 金泰中西大藥房 )</companyName>
+    <companyAddress>FLAT/RM 3-4, G/F, KAM TONG BUILDING, 12-14 MOK CHEONG STREET,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>27238889</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KARNING DISPENSARY( 嘉寧中西藥房 )</companyName>
+    <companyAddress>SHOP B4, C1 LUEN FAT MANSION, 36-42 JOHNSTON ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>25271462</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KARSONS PHARMACY O/B KARSONS GROUP LIMITED( 嘉信西藥房 )</companyName>
+    <companyAddress>SHOP G018, KOLOUR. TSUEN WAN 1, TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>35260188</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KENNEDY TOWN DISPENSARY LIMITED( 西環中西大藥房有限公司 )</companyName>
+    <companyAddress>G/F, TUNG HING MANSION, 45 BELCHER&apos;S STREET,KENNEDY TOWN,HK</companyAddress>
+    <district>KENNEDY TOWN</district>
+    <telNo>28724004</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KENWAY PHARMACY O/B KENWAY PHARMACEUTICAL LIMITED( 健威大藥房 )</companyName>
+    <companyAddress>SHOP 7 , G/F, MAYLUN APARTMENTS, 442-456 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>25617775</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KEUNG SANG DISPENSARY( 強生大藥房 )</companyName>
+    <companyAddress>G/F, 33C PORTLAND STREET,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>27713545</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KI LUN PHARMACY LIMITED( 麒麟大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 57 MEI KING STREET,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>23335752</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIM BUN DISPENSARY LTD( 金檳藥房有限公司 )</companyName>
+    <companyAddress>SHOP F, G/F, KIMBERLEY MANSION, 15 AUSTIN AVENUE,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23663458</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIN LOK DISPENSARY COMPANY LIMITED( 建樂大藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 5, G/F, HONOUR BUILDING, 78-80 TO KWA WAN ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>23622332</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIN MAN DISPENSARY O/B WALDSTEIN INTERNATIONAL LIMITED( 健民大藥房 )</companyName>
+    <companyAddress>SHOP 20A-B, G/F, SHEUNG SHUI TOWN CENTRE, SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26795119</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIN ON DISPENSARY LIMITED( 健安西藥房有限公司 )</companyName>
+    <companyAddress>G/F, 117 CHUEN LUNG STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24124338</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIN SANG DISPENSARY( 健生中西藥房 )</companyName>
+    <companyAddress>G/F, 11 FUK LO TSUN ROAD,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>23823040</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIND WEALTHY LIMITED( 仁康港灣藥房有限公司 )</companyName>
+    <companyAddress>FLAT G23, G/F, METRO HARBOUR PLAZA, NO. 8 FUK LEE STREET,TAI KOK TSUI,KLN</companyAddress>
+    <district>TAI KOK TSUI</district>
+    <telNo>23373788</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KING MAN DISPENSARY O/B GOLD BEST CAPITAL INVESTMENT LIMITED( 景文中西大藥房 )</companyName>
+    <companyAddress>SHOP 2, G/F, HONOUR HOUSE, 375-381 NATHAN ROAD,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>23886348</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIRIN DISPENSARY O/B TREASURE MAX LIMITED( 瑞麟大藥房 )</companyName>
+    <companyAddress>SHOP NO. G10, G/F, SUN HING BUILDING, 603-609 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>35795518</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIT PHARM DISPENSARY LIMITED( 健豐中西藥房有限公司 )</companyName>
+    <companyAddress>FLAT L16, LG/F, FITFORT, 560 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>25169606</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KIU FUNG DISPENSARY O/B KIU FUNG DISPENSARY LIMITED( 僑豐西藥房 )</companyName>
+    <companyAddress>SHOP 111, 1/F, WEST COMMERCIAL BLOCK, MARINA SQUARE, 12A SOUTH HORIZON DRIVE,AP LEI CHAU,HK</companyAddress>
+    <district>AP LEI CHAU</district>
+    <telNo>25800330</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KO SHUN DISPENSARY O/B KO SHUN MEDICAL LIMITED( 高信中西大藥房 )</companyName>
+    <companyAddress>SHOP A, KO SHUN HOUSE, NO. 329-331 NATHAN ROAD AND NO. 33-35 NING PO STREET,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>21562998</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KONG SHING DISPENSARY O/B SHING HING HONG KONG LIMITED( 港城中西大藥房 )</companyName>
+    <companyAddress>SHOP 3, G/F, WIN FONG HEIGHTS, 15 SHING FONG STREET,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>26100478</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KOON FAI DISPENSARY O/B EXTREME BEST LIMITED( 冠輝西藥房 )</companyName>
+    <companyAddress>SHOPS C &amp; D, G/F, 186 TEMPLE STREET,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>27810202</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KOON LEUNG PHARMACY O/B TOP PROFIT INTERNATIONAL (HK) LIMITED( 冠亮藥房 )</companyName>
+    <companyAddress>G/F, 525A NATHAN ROAD,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>23889036</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KOON MAN DISPENSARY O/B KOON SANG DISPENSARY LIMITED( 冠文西葯房 )</companyName>
+    <companyAddress>SHOP F, G/F, TAI WAN BUILDING, 10-22 TAI KWONG LANE ,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26616998</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KOON SANG DISPENSARY O/B KOON MAN MEDICAL LIMITED( 冠生中西大藥房 )</companyName>
+    <companyAddress>SHOP 109-110, 1/F, SAU MAU PING SHOPPING CENTRE, SAU MAU PING,KLN</companyAddress>
+    <district>SAU MAU PING</district>
+    <telNo>23548281</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KOON SANG DISPENSARY O/B KOON SANG DISPENSARY LIMITED( 冠生中西大藥房 )</companyName>
+    <companyAddress>SHOP 9-11, G/F, ZONE A, TAI PO MEGAMALL, 9 ON PONG ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26658789</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KOON SHING DISPENSARY O/B WINGATE MEDICAL LIMITED( 冠誠西葯房 )</companyName>
+    <companyAddress>A57, GROUND FLOOR &amp; COCKLOFT, HOP YICK PLAZA, 23-27  TAI TONG ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>26616117</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KOON WAH DISPENSARY O/B KOON WAH PHARMACY LIMITED( 冠華西葯房 )</companyName>
+    <companyAddress>M &amp; G/F, 72 PO HEUNG STREET, TAI PO MARKET,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26560530</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KOON WAH DISPENSARY O/B SUPER HARBOUR LIMITED( 冠華西藥房 )</companyName>
+    <companyAddress>G/F &amp; COCKLOFT, HUNG FAT BUILDING, 98 KWONG FUK ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26566963</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KPM PHARMACY O/B KPM HEALTH LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>PHARMACY ROOM OF UNIT 01-100, 1/F, KOWLOON HOTEL, 19-21 NATHAN ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>38936888</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KWAN HING DISPENSARY LIMITED( 鈞興大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 5 &amp; 6, G/F, WANG KWONG BUILDING, 33 NGAU TAU KOK ROAD,KOWLOON BAY,KLN</companyAddress>
+    <district>KOWLOON BAY</district>
+    <telNo>23054818</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KWOK SHING DISPENSARY O/B KWOK SHING DISPENSARY LIMITED( 國城大藥房 )</companyName>
+    <companyAddress>SHOP 4, G/F, SENTACT BUILDING, NO. 349A KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>27918388</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KWOK SHING DISPENSARY O/B KWOK SHING DISPENSARY LIMITED( 國城大藥房 )</companyName>
+    <companyAddress>SHOP 3060, L3, SHATIN LUCKY PLAZA, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26965088</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>KWOK SHING DISPENSARY O/B KWOK SHING DISPENSARY LIMITED( 國城大藥房 )</companyName>
+    <companyAddress>SHOP NOS.9&amp;10, G/F, GRANDWAY GARDEN, 5&amp;7 TSUEN NAM ROAD TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>2601 0666</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LE PHARMACY O/B GREEN HEALTH COMPANY LIMITED( 匡健藥房 )</companyName>
+    <companyAddress>FLAT 1705, 17/F, GRAND CITY PLAZA, 1-17 SAI LAU KOK ROAD,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>29405110</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LEE HONG DISPENSARY SUPERSTORE COMPANY LIMITED( 利康中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP 321, 3/F, MARITIME SQUARE, 33 TSING KING ROAD,TSING YI,NT</companyAddress>
+    <district>TSING YI</district>
+    <telNo>23181238</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LEE HONG DRUGSTORE LIMITED( 利康中西藥房(奧海)有限公司 )</companyName>
+    <companyAddress>FLAT 137, 1/F, OLYMPIAN CITY 2, TAI KOK TSUI,KLN</companyAddress>
+    <district>TAI KOK TSUI</district>
+    <telNo>28772345</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LEE ON DISPENSARY LIMITED( 利安藥房有限公司 )</companyName>
+    <companyAddress>SHOP L203, LEE ON SHOPPING CENTRE, LEE ON ESTATE, 23 SHA ON STREET,MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>31884588</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LETIAN PHARMACY LIMITED( 樂天藥房有限公司 )</companyName>
+    <companyAddress>SHOP C44AB, 1/F, KINGSWOOD RICHLY PLAZA, 1 TIN WU ROAD,TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>26829996</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LEUNG KING DISPENSARY COMPANY LIMITED( 良景藥房有限公司 )</companyName>
+    <companyAddress>STALL T-LK98-100, G/F, LEUNG KING MARKET, LEUNG KING PLAZA, LEUNG KING ESTATE,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>27990388</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LEUNG KWOK YING DISPENSARY O/B LEUNG SHUN SHING TONG, LIMITED( 梁國英藥房 )</companyName>
+    <companyAddress>G/F, 184 CHEUNG SHA WAN ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>27250339</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LI HO DISPENSARY O/B LIHO INVESTMENTS LIMITED( 利好西藥房 )</companyName>
+    <companyAddress>FLAT 60, 1/F, FORTUNE PLAZA, 4 ON CHEE ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26660444</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LOK FAI DISPENSARY O/B LOK FAI DISPENSARY LIMITED( 樂暉藥房 )</companyName>
+    <companyAddress>FLAT 4, G/F, FU HANG MANSION, 26-40 YAN CHING STREET,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>26187780</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LOK FAI DISPENSARY O/B NEW LOK FAI DISPENSARY LIMITED( 樂暉藥房 )</companyName>
+    <companyAddress>SHOP 5, GROUND FLOOR, MAN SHING BUILDING, 1-15 &amp; 9-13 KAI FAT PATH,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>26187210</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LOK SIN TONG COMMUNITY PHARMACY O/B THE LOK SIN TONG BENEVOLENT SOCIETY, KOWLOON( 樂善堂社區藥房 )</companyName>
+    <companyAddress>1/F, NO. 50 JUNCTION ROAD,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>23611308</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LOK SIN TONG MR. &amp; MRS. LEE YIN YEE COMMUNITY PHARMACY O/B THE LOK SIN TONG BENEVOLENT SOCIETY, KOWLOON( 樂善堂李賢義伉儷社區藥房 )</companyName>
+    <companyAddress>FLAT A, 1211-1215, PIONEER CENTRE, NO. 750 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23383718</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LOK SING DISPENSARY LIMITED( 樂昇大藥房有限公司 )</companyName>
+    <companyAddress>G/F AND COCKLOFT, GOLDEN CITY BUILDING, 4-6 WAN FUNG STREET,WONG TAI SIN,KLN</companyAddress>
+    <district>WONG TAI SIN</district>
+    <telNo>2328 6396</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUEN FUNG DISPENSARY LIMITED( 聯豐大藥房有限公司 )</companyName>
+    <companyAddress>SHOP NOS. G063-066, G/F, TUEN MUN TOWN PLAZA PHASE I, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24511001</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUEN ON PHARMACY COMPANY LIMITED( 聯安大藥房有限公司 )</companyName>
+    <companyAddress>1/F &amp; G/F, 305A NGAU TAU KOK ROAD,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>23892811</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUEN SHING DISPENSARY COSMETIC LIMITED( 聯誠大藥房化粧品有限公司 )</companyName>
+    <companyAddress>SHOP 46, G/F, KINGS WING PLAZA 2, 1 ON KWAN STREET, SHEK MUN,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>28661136</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUEN SHING DISPENSARY O/B HONOR MAGIC LIMITED( 聯城中西大藥房 )</companyName>
+    <companyAddress>G/F, 22 FU SHIN STREET,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26569272</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUEN YICK DISPENSARY CO( 聯益中西葯房 )</companyName>
+    <companyAddress>FLAT R-107, G/F, BUTTERFLY PLAZA, BUTTERFLY ESTATE, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24634302</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUEN YUE PHARMACY LIMITED( 聯譽藥房有限公司 )</companyName>
+    <companyAddress>SHOP 1, G/F, EDITION 178, 178 HING FONG ROAD,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>36195462</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG DISPENSARY O/B LUNG FUNG DISPENSARY (MAIN STORE) LIMITED( 龍豐藥房 )</companyName>
+    <companyAddress>SHOP 3, LEVEL 1, LUNG FUNG GARDEN, 33 LUNG SUM AVENUE,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26684625</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG DISPENSARY O/B MAN FUNG DISPENSARY LIMITED( 龍豐藥房 )</companyName>
+    <companyAddress>G/F, 22 LUEN SHING STREET, LUEN WO MARKET,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>29475218</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B ACCESS HOLDINGS LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP NOS.17&amp;18, 43-46, 49-51, LEVEL 3, SOUTH WING OF TREND PLAZA, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>2175 4066</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B CHINA SMART CAPITAL INVESTMENT LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP 1 OF G/F, SITE 4, ABERDEEN CENTRE, 2-4 &amp; 14-16 NAM NING STREET,ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>2469 0093</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B FOREVER RISING WORLDWIDE LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP NOS.G01, 02, 03, 05&amp;08, G/F &amp; BASEMENT L1, CARNARVON PLAZA, NO.20 CARNARVON ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>26689702</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B FULL HONEST ASIA LIMITED( 龍豐 )</companyName>
+    <companyAddress>G/F &amp; MEZZANINE FLOOR, YU TO SANG BUILDING, 37 QUEEN&apos;S ROAD CENTRAL,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>22658068</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B GAIN OCEAN INTERNATIONAL LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP 2 AND SHOP 3 ON G/F, TUNG YIK BUILDING, NO. 8 YU KING SQUARE,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>23682872</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B LUNG FUNG DISPENSARY (3RD STORE) LIMITED( 龍豐 )</companyName>
+    <companyAddress>G/F 107-109 SAN FUNG AVENUE, G/F &amp; CL 111 SAN FUNG AVENUE, G/F &amp; CL A-C G/F E3 113-119 SAN FUNG AVENUE, SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26717185</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B MAN WAH HEALTH LIMITED( 龍豐 )</companyName>
+    <companyAddress>PORTION OF GROUND FLOOR , FOREMOST BUILDING, 19-21 JORDAN ROAD,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>26730237</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B MAX DRAGON CAPITAL INVESTMENT LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP 1-3, G/F, UNITED BUILDING, 135-145 KING&apos;S ROAD &amp; 3 OIL STREET,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>2359 9980</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B RICH MORE INVESTMENT LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP 6A ON THE GROUND FLOOR, SITE 1, WHAMPOA GARDEN, HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>2382 2061</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B SUCCESS POWER INDUSTRIAL LIMITED( 龍豐 )</companyName>
+    <companyAddress>PORTION A1 OF 1ST FLOOR OF CINEMA II, TAI PO PLAZA, NO 1 ON TAI ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>2383 6148</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG MALL O/B TAI TAK PHARMACY LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP NO.6-8,15,16A&amp;B,17B&amp;C, LEVEL 3, SHATIN CENTRE, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>27209389</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG O/B BEST HARVEST ENTERPRISES LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP NO.13, 15-17, LEVEL 2, FANLING TOWN CENTER, NO.18 FANLING STATION ROAD,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>2416 5039</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG FUNG O/B TRUE HARVEST DISPENSARY COMPANY LIMITED( 龍豐 )</companyName>
+    <companyAddress>SHOP NO. A ON GROUND FLOOR, GALA PLACE, 56 DUNDAS STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>2811 3890</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUNG SHING DISPENSARY O/B LUNG SHING CO. LIMITED( 龍城大葯房 )</companyName>
+    <companyAddress>G/F, 1/F, 28A &amp; G/F, 1/F, 2/F , 28 GRANVILLE ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23679279</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>LUTHERAN HOMANTIN COMMUNITY PHARMACY O/B THE LUTHERAN CHURCH, HONG KONG SYNOD LIMITED( 路德會何文田社區藥房 )</companyName>
+    <companyAddress>G01, G/F, 89 CHUNG HAU STREET,HO MAN TIN,KLN</companyAddress>
+    <district>HO MAN TIN</district>
+    <telNo>2199 9361</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MAN HONG PHARMACY O/B PACIFIC FIRST (H.K.) LIMITED( 文康大藥房 )</companyName>
+    <companyAddress>SHOP 16, LEVEL 1, JADE PLAZA , 3 ON CHEE ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26649808</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MAN ON DISPENSARY COMPANY LIMITED( 文安藥房有限公司 )</companyName>
+    <companyAddress>G/F &amp; COCKLOFT, 90 SAN HONG STREET, SHEK WU HUI,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>23388854</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MAN SANG DISPENSARY LIMITED( 民生藥房有限公司 )</companyName>
+    <companyAddress>G/F, 16 TIN LOK LANE,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>28035118</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MAN TAK PHARMACY O/B MAGNUM (INVESTMENT) CORPORATION LIMITED( 萬得藥房 )</companyName>
+    <companyAddress>SHOP C, G/F, SHUN LOONG MANSION, 84-90 BONHAM STRAND EAST,SHEUNG WAN,HK</companyAddress>
+    <district>SHEUNG WAN</district>
+    <telNo>25430503</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANGA O/B GOOD REPUTATION MEDICINE LIMITED( 萬家 )</companyName>
+    <companyAddress>SHOP C, G/F, PAK YEE BUILDING, NOS. 26-34 KAU YUK ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>2116 0948</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS BABY O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP A213, LEVEL 2, NEW TOWN PLAZA PHASE III, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>23425598</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS BABY O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 2008, LEVEL 2, YOHO MALL I, NO. 9 LONG YAT ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24709371</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS BABY O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 106A, METROPOLIS PLAZA, 8 LUNG WAN STREET,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>23253728</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS BABY O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP UNIT F68, 1/F, POPCORN, 9 TONG CHUN STREET,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>27521167</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 108, SAU MAU PING SHOPPING CENTRE, SAU MAU PING ESTATE, SAU MAU PING,KLN</companyAddress>
+    <district>SAU MAU PING</district>
+    <telNo>2354 8572</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP A&amp;B, G/F, LUNG HA BUILDING, NOS. 122-130 SAN FUNG AVENUE, SHEK WU HUI,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26575239</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>G/F, OXFORD COMMERCIAL BUILDING, 494-496 NATHAN ROAD,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo></telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 02, G/F, FORTRESS TOWER, 250 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>21171502</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 233 ON 2/F, DOMAIN, YAU TONG,KLN</companyAddress>
+    <district>YAU TONG</district>
+    <telNo>28703578</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 1, G/F, SINO CHEER PLAZA, 23 JORDAN ROAD,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>27826327</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>UNIT MTR-09, FESTIVAL WALK, 80 TAT CHEE AVENUE,KOWLOON TONG,KLN</companyAddress>
+    <district>KOWLOON TONG</district>
+    <telNo>22657325 / 31040230</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOPS NOS. 1116-1118 , LEVEL ONE, MCP CENTRAL, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>26249599</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO.10, G/F, GRANDEUR GARDEN SHOPPING ARCADE , 55-65 TAI WAI ROAD,TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>2698 3157</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS. A48 &amp; A49 &amp; A50, LEVEL 1, UPTOWN PLAZA, 9 NAM WAN ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26743028</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>UNIT 7E105, L7 DEPARTURES HALL, TERMINAL 1, HONG KONG INTERNATIONAL AIRPORT, LANTAU ISLAND,NT</companyAddress>
+    <district>LANTAU ISLAND</district>
+    <telNo>22610590</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 162, ON LEVEL 1, MOKO, 193 PRINCE EDWARD ROAD WEST,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo></telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS.L2-97 &amp; L2-98, LEVEL 2, V WALK, NO.28  SHAM MONG ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>2799 1050</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP UNIT 342, 3/F, THE LOHAS, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>27591179</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP M28 &amp; 29, MTR LEVEL, V CITY, 83 TUEN MUN HEUNG SZE WUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>26600114</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP UNITS F16A &amp; F17-F17A, TELFORD PLAZA, KOWLOON BAY,KLN</companyAddress>
+    <district>KOWLOON BAY</district>
+    <telNo>27986524</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 110-125, TSUEN KAM CENTRE, TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24923690</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP UNIT 216-217, LEVEL 2, MARITIME SQUARE , 33 TSING KING ROAD,TSING YI,NT</companyAddress>
+    <district>TSING YI</district>
+    <telNo>24953783</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 377-378, PLAZA HOLLYWOOD, DIAMOND HILL,KLN</companyAddress>
+    <district>DIAMOND HILL</district>
+    <telNo>31010164</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 3 &amp; 4, G/F, METROPOLITAN RISE , 28 MA TAU KOK ROAD,MA TAU WAI,KLN</companyAddress>
+    <district>MA TAU WAI</district>
+    <telNo>2714 4547</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>UNIT 7T100, TERMINAL 1, HONG KONG INTERNATIONAL AIRPORT, 1 CHEONG HONG ROAD,LANTAU ISLAND,NT</companyAddress>
+    <district>LANTAU ISLAND</district>
+    <telNo>22734941</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 3183A, 3/F, LOK FU PLACE, 198 JUNCTION ROAD,WONG TAI SIN,KLN</companyAddress>
+    <district>WONG TAI SIN</district>
+    <telNo>2309 1114</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 02, G/F, REGENT CENTRE, 88 QUEEN&apos;S ROAD CENTRAL,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>28106281</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS. 4, G/F, KWONG WAH CENTRE, 34-36 FAU TSOI STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24435965</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 201, LEVEL 2, TAI WO PLAZA, TAI WO ESTATE, 12 TAI PO TAI WO ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26619026</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>G/F, 25-27 SING WOO ROAD,HAPPY VALLEY,HK</companyAddress>
+    <district>HAPPY VALLEY</district>
+    <telNo>25756904</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO.L029, G/F, TIN YIU PLAZA, TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>2447 9395</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS. B108-B110, BASEMENT 1, K11, NO. 18 HANOI ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>25278932</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS 142-143, 1/F, OLYMPIAN CITY 2, OLYMPIAN CITY, TAI KOK TSUI,KLN</companyAddress>
+    <district>TAI KOK TSUI</district>
+    <telNo>22724972</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>ALL THAT SHOP G02, GROUND FLOOR, HANG LUNG CENTRE, NOS. 2-20 PATERSON STREET,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>25681518</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 104, 1/F, +WOO PHASE 2, 12-18 TIN YAN ROAD,TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>24159408</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP A, G/F, FOURSEAS BUILDING, NOS. 208-212 NATHAN ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>27206675</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 99B, G/F, MEI FOO SUN CHUEN, 69-119 BROADWAY,MEI FOO,KLN</companyAddress>
+    <district>MEI FOO</district>
+    <telNo>27429664</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS. L1-28 &amp; L1-29, LEVEL 1, APM MILLENNIUM CITY 5, KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>31489369</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 17, G1A, G/F, 1-7 WU KWONG STREET,HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>23341039</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP C, E-G &amp; J, G/F, EVERWIN MANS, 18 JOHNSTON ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>21119641</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOPS L3-1, LEVEL 3, SCENEWAY PLAZA, NO. 8 SCENEWAY ROAD,LAM TIN,KLN</companyAddress>
+    <district>LAM TIN</district>
+    <telNo>27688524</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 3304, LEVEL 3, GATEWAY ARCADE, HARBOUR CITY, TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>26799313</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP G30-32, FORTUNE CITY ONE, CITY ONE, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26460884</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>FLAT/RM 183-185, G/F, AMOY PLAZA PHASE 2, 77 NGAU TAU KOK ROAD,NGAU TAU KOK,KLN</companyAddress>
+    <district>NGAU TAU KOK</district>
+    <telNo>23313357</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>G/F, 7 TUNG MING STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>23434099, 23434003</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 307 &amp; 307A, LEVEL 3, NEW TOWN PLAZA PHASE 1, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26986470</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 1-11, LEVEL 4, NEW JADE SHOPPING ARCADE, CHAI WAN,HK</companyAddress>
+    <district>CHAI WAN</district>
+    <telNo>25951709</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOPS 3-4, G/F, TUNG CHUNG CRESCENT, TUNG CHUNG,NT</companyAddress>
+    <district>TUNG CHUNG</district>
+    <telNo>31474376</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS. 130 &amp; 181-183 ON 1/F, YUEN LONG PLAZA, YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>23206205</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 312, THIRD FLOOR, LANDMARK ATRIUM, 15 QUEEN&apos;S ROAD CENTRAL,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>34602024</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS. 139-142, G/F, FANLING CENTRE, NO. 33 SAN WAN ROAD,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>26600114</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS. B119-B120, B1 FLOOR, AIRSIDE, NO.2 CONCORDE ROAD, KAI TAK,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>27746011</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NOS. G016 &amp; G017, G/F, KOLOUR. TSUEN WAN I, 68 CHUNG ON STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>29407827</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>PORTION OF GROUND FLOOR, HARROW MANSION, 170-172 ABERDEEN MAIN ROAD,ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>26289049</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 1092, LEVEL 1, ELEMENTS, 1 AUSTIN ROAD WEST,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>21968125</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO.238A &amp; 238B, LEVEL 2, EAST POINT CITY, 8 CHUNG WA ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>26284027 26284736 (Disp)</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP 11 &amp; 11A, GROUND FLOOR, CHINA HONG KONG CITY, 33 CANTON ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>2752 7938</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>G/F, CAMBRIDGE HOUSE, NOS. 26-28 CAMERON ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>29076556</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>UNIT NO. 122, FIRST FLOOR, MARINA SQUARE WEST COMMERCIAL BLOCK, SOUTH HORIZONS, AP LEI CHAU,HK</companyAddress>
+    <district>AP LEI CHAU</district>
+    <telNo>25375180</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS O/B THE DAIRY FARM COMPANY, LIMITED( 萬寧 )</companyName>
+    <companyAddress>SHOP NO. 7, G/F, HING FAT HOUSE, NOS. 9-13 KAU YUK ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24168156</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. 417-419, LEVEL 4, METROPLAZA, KWAI FONG,NT</companyAddress>
+    <district>KWAI FONG</district>
+    <telNo>29736338</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP G20-22, G/F, GRAND PLAZA, 625 &amp; 639 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>27926422</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP B, G/F, 517 JAFFE ROAD,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>25746092</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>NO. 420, CITYPLAZA 1, 18 TAI KOO SHING ROAD,TAI KOO SHING,HK</companyAddress>
+    <district>TAI KOO SHING</district>
+    <telNo>29070621</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP A, G/F, CAMBRIDGE HOUSE, TAIKOO PLACE, 979 KING&apos;S ROAD,QUARRY BAY,HK</companyAddress>
+    <district>QUARRY BAY</district>
+    <telNo>22844810</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 2108, LEVEL 2, MOSTOWN, MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>26330406</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 2004, PODIUM LEVEL 2, IFC MALL , 1 HARBOUR VIEW STREET,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>25239135</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. 419-423, LEVEL 4, LANDMARK NORTH, 39 LUNG SUM AVENUE, SHEK WU HUI,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26728649</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MANNINGS PLUS O/B THE DAIRY FARM COMPANY, LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. 2199B-2199F, 2/F, PHASE 1, TUEN MUN TOWN PLAZA, 1 TUEN SHUN STREET,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24041372</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MATSUKIYO O/B MATSUMOTO KIYOSHI (HK) CO., LIMITED( 松本清 )</companyName>
+    <companyAddress>FLAT 1-3&amp;5, G/F, KIMBERLEY 26, 26 KIMBERLEY ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>34254137</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MATSUKIYO O/B MATSUMOTO KIYOSHI (HK) CO., LIMITED( 松本清 )</companyName>
+    <companyAddress>SHOP G15-19 &amp; 104, GRAND PLAZA, NO. 625 &amp; 639 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>61490858</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MATSUKIYO O/B MATSUMOTO KIYOSHI (HK) CO., LIMITED( 松本清 )</companyName>
+    <companyAddress>SHOP NO. M-6, MTR LEVEL, V CITY, 83 TUEN MUN HEUNG SZE WUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>28898921</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MATSUKIYO O/B MATSUMOTO KIYOSHI (HK) CO., LIMITED( 松本清 )</companyName>
+    <companyAddress>SHOP A139, L1, YOHO MALL II, YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>3971 0281</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MATSUKIYO O/B MATSUMOTO KIYOSHI (HK) CO., LIMITED( 松本清 )</companyName>
+    <companyAddress>SHOP M56-M57, MTR FLOOR , MOKO, 193 PRINCE EDWARD ROAD WEST,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>2988 8307</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MATSUMOTO KIYOSHI APM O/B MATSUMOTO KIYOSHI (HK) CO., LIMITED( 松本清A P M )</companyName>
+    <companyAddress>SHOP UNIT UC-17 &amp; 19, NO. 418 KWUN TONG ROAD,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>61490858</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MATSUMOTO KIYOSHI CAUSEWAY BAY FLAGSHIP O/B MATSUMOTO KIYOSHI (HK) CO., LIMITED( 松本清銅鑼灣旗艦店 )</companyName>
+    <companyAddress>SHOP G03-04 &amp; SHOP F02-06, HANG LUNG CENTRE, 2-20 PATERSON STREET,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>61490858</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MATSUMOTO KIYOSHI NEW TOWN PLAZA O/B MATSUMOTO KIYOSHI (HK) CO., LIMITED( 松本清 (新城市廣場) )</companyName>
+    <companyAddress>SHOP 250 LEVEL 2 &amp; 359 LEVEL 3, NEW TOWN PLAZA, SHATIN CENTRE STREET, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>98731996</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MAX WEALTHY DISPENSARY O/B KIND WEALTHY LIMITED( 萬利來藥房 )</companyName>
+    <companyAddress>G/F, 141 TAI KOK TSUI ROAD,TAI KOK TSUI,KLN</companyAddress>
+    <district>TAI KOK TSUI</district>
+    <telNo>23900920</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MERLIN PHARMACY LIMITED( 美侖葯房有限公司 )</companyName>
+    <companyAddress>SHOP 18, G/F, 29 SAU FU STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24420988</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>METHODIST ENTRUST COMMUNITY PHARMACY O/B THE METHODIST CHURCH, HONG KONG( 循道衛理中心 衛信社區藥房 )</companyName>
+    <companyAddress>17/F, CONGREGATION HOUSE, NO. 119 LEIGHTON ROAD,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>9665 6320</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>METRO CITY DISPENSARY LIMITED( 新都城中西藥房有限公司 )</companyName>
+    <companyAddress>37-38 UG, METRO CITY PLAZA , PHASE 2, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>26232388</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MING FUNG DISPENSARY LIMITED( 名豐大藥房有限公司 )</companyName>
+    <companyAddress>G/F, YEN DACK BUILDING, 107 CHUN YEUNG STREET,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>35201348</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MING SUM DISPENSARY COMPANY O/B HYGIENE MEDICINE LIMITED( 銘森大藥房 )</companyName>
+    <companyAddress>SHOP A, G/F, LUN MAY BUILDING, 386-390 CASTLE PEAK ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>28062022</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MOLECULAR IMAGING AND MEDICAL CYCLOTRON CENTRE( 份子掃描及醫療迴旋加速器中心 )</companyName>
+    <companyAddress>RM 01-RM 32, LG3-01 FACULTY OF MEDICINE BUILDING, 21 SASSOON ROAD,POK FU LAM,HK</companyAddress>
+    <district>POK FU LAM</district>
+    <telNo>39177511</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MORECARE PHARMACY LIMITED( 濟民西藥房有限公司 )</companyName>
+    <companyAddress>SHOP 36B, LEVEL 3, HILTON PLAZA, 3-9 SHA TIN CENTRE STREET,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>28869880</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>MYER PHARMACY O/B MEAN GOOD LIMITED( 金華中西藥房 )</companyName>
+    <companyAddress>G/F , TAI ON BUILDING, 828 CANTON ROAD,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>27712877</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NAM PEK GINSENG MEDICINE PHARMACY CO O/B PERFECT WINNER ENTERPRISES LIMITED( 南北中西大藥房 )</companyName>
+    <companyAddress>ROOM D1, G/F, 12 HONG LOK ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24781449</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NAM WAH PHARMACY O/B NAM WAH PHARMACY LIMITED( 南華藥房 )</companyName>
+    <companyAddress>G/F, 42 ARGYLE STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23916125</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NATIONAL PHARMACY O/B CHI MAN DISPENSARY LIMITED( 國民大藥房 )</companyName>
+    <companyAddress>SHOP A &amp; B G/F &amp; FLAT A &amp; B 1/F, KWOK WING HOUSE, 63, 63A, 65 TUNG CHOI STREET G/F &amp; COCKLOFT 67 TUNG CHOI STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>24404818</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW CITY DISPENSARY (HONG KONG) COMPANY LIMITED( 新城中西藥房(香港)有限公司 )</companyName>
+    <companyAddress>SHOP UNIT 204, LEVEL 2, THE LOHAS, NO. 1 LOHAS PARK ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>25758433</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW CITY DISPENSARY GROUP LIMITED( 新城藥房集團有限公司 )</companyName>
+    <companyAddress>SHOP NO(S). 2316 ON LEVEL 2 OF MOSTOWN, MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>26230038</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW CITY DISPENSARY O/B EXCEL LOYAL (HONG KONG) LIMITED( 新城中西藥房 )</companyName>
+    <companyAddress>ROOM 3B, G/F, KAI TAK GARDEN, PHASE II, 121 CHOI HUNG ROAD,WONG TAI SIN,KLN</companyAddress>
+    <district>WONG TAI SIN</district>
+    <telNo>29979181</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW CITY DISPENSARY O/B HAPPY RIGHT INDUSTRIES LIMITED( 新城中西藥房 )</companyName>
+    <companyAddress>ROOM 218-9, L2/F, METRO CITY PHASE I, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>26237594</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW FU KEUNG DISPENSARY COMPANY LIMITED( 新富強藥房有限公司 )</companyName>
+    <companyAddress>SHOP 5, G/F, SOUTHERN BUILDING, 257-273 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>28878798</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW SIU WO PHARMACY( 新兆和西藥房 )</companyName>
+    <companyAddress>SHOP NO. 2-A, G/F, TAK WAH STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24920987</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW STAR PHARMACY LIMITED( 新星中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOP A, G/F, DIAMOND BUILDING, 6-18 TIN LOK LANE,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>31623568</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW TOWN PHARMACY LIMITED( 屯門葯房有限公司 )</companyName>
+    <companyAddress>27A, G/F, HONELEY COURT, 94-110 HEUNG SZE WUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24522599</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NEW WANG HING DISPENSARY O/B CHUN TUNG MEDICAL LIMITED( 新宏興中西藥房 )</companyName>
+    <companyAddress>SHOP D, G/F, KAM LAI BUILDING, 3 KAI MAN PATH,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24301261, 24301262</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>NORTH POINT DISPENSARY LIMITED( 北角藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 1, G/F, 11-13 NORTH POINT ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>25780166</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>OCEAN DISPENSARY LIMITED( 海洋中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 1, G/F, CHUNG HING MANSION, NO.981A-981F KING&apos;S ROAD, QUARRY BAY,HK</companyAddress>
+    <district>QUARRY BAY</district>
+    <telNo>25637585</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>OCEAN VIEW DISPENSARY LIMITED( 海昇西藥房有限公司 )</companyName>
+    <companyAddress>SHOP S4, G/F, OCEANIC MANSION, 1018 KING&apos;S ROAD,QUARRY BAY,HK</companyAddress>
+    <district>QUARRY BAY</district>
+    <telNo>25655900</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ODIS DISPENSARY LIMITED( 學勤藥房有限公司 )</companyName>
+    <companyAddress>SHOP 3, G/F, MAN SHING BUILDING , NOS. 1/5 &amp; 9/13  KAI FAT PATH ,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>25080238</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ON HONG DISPENSARY O/B FAMOUS ASIA CORPORATION LIMITED( 安康大藥房 )</companyName>
+    <companyAddress>FLAT C, G/F, TONG SING MANSION, NOS. 72-82 TSEUK LUK STREET,SAN PO KONG,KLN</companyAddress>
+    <district>SAN PO KONG</district>
+    <telNo>28685928</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ON TAT DISPENSARY( 安達西葯房 )</companyName>
+    <companyAddress>SHOP NO. LG23, ON TAT SHOPPING CENTRE, KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>23808999</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ON TAT PHARMACY CO., LIMITED( 安達藥房有限公司 )</companyName>
+    <companyAddress>FLAT 4-6, G/F, ON YAM SHOPPING CENTRE, ON YAM ESTATE, NO. 7 ON CHUK STREET,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>23808866</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>OSON DISPENSARY COMPANY LIMITED( 奧新西藥房有限公司 )</companyName>
+    <companyAddress>SHOP G2, G/F, SUNLIGHT BUILDING, 273 SHUN NING ROAD,CHEUNG SHA WAN,KLN</companyAddress>
+    <district>CHEUNG SHA WAN</district>
+    <telNo>28023018</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>OSON PHARMACY (Y.T.) O/B OSON PHARMACY COMPANY LIMITED( 奧新藥房(逸東) )</companyName>
+    <companyAddress>SHOP NO. 10, G/F, YAT TUNG SHOPPING CENTRE, YAT TUNG ESTATE, 8 YAT TUNG STREET,TUNG CHUNG,NT</companyAddress>
+    <district>TUNG CHUNG</district>
+    <telNo>23323923</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>OSON PHARMACY COMPANY LIMITED( 奧新藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 2114, 2/F, LOK FU PLACE, 198 JUNCTION ROAD,LOK FU,KLN</companyAddress>
+    <district>LOK FU</district>
+    <telNo>27862021</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PACIFIC PHARMACY CO( 海運藥房公司 )</companyName>
+    <companyAddress>G/F, 36E SHANTUNG STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23320078</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PAN PACIFIC DISPENSARY LIMITED( 泛亞大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 51 LION ROCK ROAD,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>23839101</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PEACE DISPENSARY LTD( 未有登記中文名稱 )</companyName>
+    <companyAddress>G/F AND MEZZANINE FLOOR, 352 SHANGHAI STREET,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>23840422</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PEDDER HEALTH PHARMACY O/B PEDDER HEALTH PHARMA COMPANY LIMITED( 仁德醫健藥房 )</companyName>
+    <companyAddress>PORTION OF SHOP 1011-16, 10/F, H ZENTRE, 15 MIDDLE ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>29058333</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PEONY DISPENSARY O/B SHUNDUO COMPANY LIMITED( 牡丹西藥房 )</companyName>
+    <companyAddress>SHOP A62, G/F, HOP YICK PLAZA, 16-20 HOP CHOI STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>23688088</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PERFECT PHARMACY O/B GRACE SUMMIT LIMITED( 海健藥房 )</companyName>
+    <companyAddress>SHOP A, G/F, TAK CHEONG COMMERCIAL BUILDING, 215 PORTLAND STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>26269138</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARM - UNION PHARMACY( 聯合葯房 )</companyName>
+    <companyAddress>SHOP A, G/F, SIU MING BUILDING, 44,46&amp;50 KAU YUK ROAD&amp;10-12 YUEN LONG HONG LOK ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24432278</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARM+ ABERDEEN KAI-FONG WELFARE ASSOCIATION COMMUNITY PHARMACY O/B ABERDEEN KAI-FONG WELFARE ASSOCIATION LIMITED( 藥健同心香港仔坊會社區藥房 )</companyName>
+    <companyAddress>SHOP NO. L-404, LEVEL 4, LEI TUNG COMMERCIAL CENTRE (PHASE 1), AP LEI CHAU,HK</companyAddress>
+    <district>AP LEI CHAU</district>
+    <telNo>2180 5320</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARM+ HAVEN OF HOPE COMMUNITY PHARMACY O/B HAVEN OF HOPE CHRISTIAN SERVICE( 藥健同心靈實社區藥房 )</companyName>
+    <companyAddress>SHOP NO. G32, GROUND FLOOR, MCP DISCOVERY, 8 MAU YIP ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>26235512</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARM+ HONG KONG SHENG KUNG HUI COMMUNITY PHARMACY O/B HONG KONG SHENG KUNG HUI WELFARE COUNCIL LIMITED( 藥健同心香港聖公會社區藥房 )</companyName>
+    <companyAddress>SHOP 3, CHEUNG YING ALLEY, THIRD GROUND FLOOR OF TROPICANA GARDENS, 110 LUNG CHEUNG ROAD,WONG TAI SIN,KLN</companyAddress>
+    <district>WONG TAI SIN</district>
+    <telNo>21160382</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARM+ LOK SIN TONG COMMUNITY PHARMACY O/B THE LOK SIN TONG BENEVOLENT SOCIETY, KOWLOON( 藥健同心樂善堂社區藥房 )</companyName>
+    <companyAddress>SHOP 2, G/F, THE GOLDEN GATE, NO. 1 PLOVER COVE ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>21872780</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARM+ POK OI HOSPITAL COMMUNITY PHARMACY O/B POK OI HOSPITAL( 藥健同心博愛醫院社區藥房 )</companyName>
+    <companyAddress>FLAT 904-5 9/F AND FLAT 1103 11/F, KWONG WAH PLAZA, 11 TAI TONG ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>35905766</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARM+ ST. JAMES&apos; SETTLEMENT COMMUNITY PHARMACY O/B ST. JAMES&apos; SETTLEMENT( 藥健同心聖雅各福群會社區藥房 )</companyName>
+    <companyAddress>9/F, 383 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo></telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARM+ YWCA COMMUNITY PHARMACY O/B HONG KONG YOUNG WOMEN&apos;S CHRISTIAN ASSOCIATION( 藥健同心女青社區藥房 )</companyName>
+    <companyAddress>ROOM 903, SPOT, 48 LUNG SUM AVENUE,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo></telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHARMILY O/B PHARMILY COMMUNITY HEALTHCARE LIMITED( 藥薈里 )</companyName>
+    <companyAddress>OFFICE NO.4, 6/F, RIGHTEOUS CENTRE, 585 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>3101 5930</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHILANTHROPIC COMMUNITY PHARMACY O/B ST. JAMES&apos; SETTLEMENT( 惠澤社區藥房 )</companyName>
+    <companyAddress>ROOM 8, 8/F, ST. JAMES&apos; SETTLEMENT, 85 STONE NULLAH LANE,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>28313279</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHILANTHROPIC COMMUNITY PHARMACY O/B ST. JAMES&apos; SETTLEMENT( 惠澤社區藥房 )</companyName>
+    <companyAddress>ROOM 12B &amp; 17, 9/F, SHATIN GALLERIA, 18-24 SHAN MEI STREET,FO TAN,NT</companyAddress>
+    <district>FO TAN</district>
+    <telNo>28354320</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHILANTHROPIC COMMUNITY PHARMACY O/B ST. JAMES&apos; SETTLEMENT( 惠澤社區藥房 )</companyName>
+    <companyAddress>SHOP NO. 7, G/F, HIGH ONE GRAND, NO. 188 FUK WING STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23899034</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PHILANTHROPIC COMMUNITY PHARMACY O/B ST. JAMES&apos; SETTLEMENT( 惠澤社區藥房 )</companyName>
+    <companyAddress>SHOP C1, 12/F, TG PLACE, 10 SHING YIP STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>21164958</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PIONEER HK PHARMACY O/B FAMOUS LUCKY STAR LIMITED( 先鋒香港藥房 )</companyName>
+    <companyAddress>G/F, 138 CASTLE PEAK ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>2369 2338</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PO LING DISPENSARY O/B LINK FORTUNE HOLDINGS LIMITED( 保寧藥房 )</companyName>
+    <companyAddress>G/F, 56 SAN HONG STREET,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26723416</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PO SANG PHARMACY O/B PO SANG PHARMACY LIMITED( 寶生大藥房 )</companyName>
+    <companyAddress>G/F, 112 SHAU KEI WAN ROAD,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>28562882</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PO TAT DISPENSARY LIMITED( 寶達藥房有限公司 )</companyName>
+    <companyAddress>SHOP 16, G/F, PO TAT SHOPPING CENTRE, 2 PO LAM ROAD,SAU MAU PING,KLN</companyAddress>
+    <district>SAU MAU PING</district>
+    <telNo>23461555</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>POPULAR DISPENSARY( 萬藥坊中西大藥房 )</companyName>
+    <companyAddress>SHOP NO. 5, G/F, LEI YUE MUN PLAZA , YAU TONG,KLN</companyAddress>
+    <district>YAU TONG</district>
+    <telNo>35860491</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PRECIOUS BLOOD (CARITAS) COMMUNITY PHARMACY O/B PRECIOUS BLOOD HOSPITAL (CARITAS) MANAGEMENT COMPANY LIMITED( 寶血 (明愛) 社區藥房 )</companyName>
+    <companyAddress>PORTION OF 1/F, PRECIOUS BLOOD HOSPITAL (CARITAS), 113 CASTLE PEAK ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>35909211</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PROSPERITY DISPENSARY LIMITED( 昌盛中西大藥房有限公司 )</companyName>
+    <companyAddress>A3, G/F , PAK CHEUNG BUILDING, NO. 59A-63A SHAN TUNG STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>21530818</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>PROSPEROUS DISPENSARY O/B INCOME PROFIT (HK) LIMITED( 泓盛大藥房 )</companyName>
+    <companyAddress>SHOP A, G/F, 200 DES VOEUX ROAD WEST,SHEUNG WAN,HK</companyAddress>
+    <district>SHEUNG WAN</district>
+    <telNo>25590172</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>QUALITY DISPENSARY LIMITED( 優品中西大藥房有限公司 )</companyName>
+    <companyAddress>GROUND FLOOR AND COCKLOFT, NO. 152 SAI YEUNG CHOI STREET SOUTH,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23201898</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>QUALITY HEALTHCARE PHARMACY O/B QUALITY HEALTHCARE MEDICAL CENTRE LIMITED( 卓健藥房 )</companyName>
+    <companyAddress>PORTION OF SHOP NO 6, 2/F, THE QUAYSIDE, 77 HOI BUN ROAD,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>37048410</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>REGAL DISPENSARY( 義成藥房 )</companyName>
+    <companyAddress>G/F, 29E WONG NAI CHUNG ROAD,HAPPY VALLEY,HK</companyAddress>
+    <district>HAPPY VALLEY</district>
+    <telNo>25735247</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>REN DA DISPENSARY O/B YAN TAI MEDICINE COMPANY LIMITED( 仁大藥房 )</companyName>
+    <companyAddress>FLAT G, KAM LAI BUILDING, 5 KAI MAN PATH,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>26187191</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>RENHE DISPENSARY O/B UNITY FAVOR LIMITED( 仁和中西大藥房 )</companyName>
+    <companyAddress>SHOP 1, G/F, BLOCK B, WAH MAY BUILDING, NO.207,209&amp;213 PORTLAND STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>2354 8899</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>RIT BIOTECH COMPANY LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>UNIT A, 4/F, HK BAPTIST HOSPITAL SUPPORT SERVICES CENTRE, NO. 9 LOK YIP ROAD,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>26822929</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>ROYAL CARE DISPENSARY O/B ROYAL CARE DISPENSARY LIMITED( 御康藥房 )</companyName>
+    <companyAddress>FLAT 16, UPPER GROUND FLOOR, AVON PARK, 15 YAT MING ROAD,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>26830816</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>RXPLUS PHARMACY O/B RXPLUS LIMITED( 康是美大藥房 )</companyName>
+    <companyAddress>G/F, 138 NGA TSIN WAI ROAD,KOWLOON CITY,KLN</companyAddress>
+    <district>KOWLOON CITY</district>
+    <telNo>23832711</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>S.C. EON PHARMACY CO., LIMITED( 時代中西葯房有限公司 )</companyName>
+    <companyAddress>SHOP NO. A, G/F, SITE 1, CHARMING GARDEN, NO. 16 HOI TING ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>21481408</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SAFEMED DISPENSARY O/B THE HONG KONG PHARMACEUTICAL CARE FOUNDATION LIMITED( 配安心藥房 )</companyName>
+    <companyAddress>UNIT 1-4, 32/F, NEW TREND CENTRE, 704 PRINCE EDWARD ROAD EAST &amp; 104 KING FUK STREET,SAN PO KONG,KLN</companyAddress>
+    <district>SAN PO KONG</district>
+    <telNo>29790380</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SAMMY PHARMACEUTICAL LIMITED( 森美藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 59/C, G/F, RICHLAND GARDEN, NO. 138 WU CHUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24047876</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SAN FUNG DISPENSARY LIMITED( 新豐大藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 114, LEVEL 1, TAI WO PLAZA, NO. 12 TAI PO TAI WO ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26372038</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SANG SANG DISPENSARY O/B SANG SANG DISPENSARY LIMITED( 生生大藥房 )</companyName>
+    <companyAddress>SHOP 5, G/F., HING FAT BUILDING, NO. 49 KAI MAN PATH,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>94645002</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHEUNG TAK DISPENSARY LIMITED( 尚德藥房有限公司 )</companyName>
+    <companyAddress>SHOP 10, G/F, TKO SPOT, 2 TONG MING STREET,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>21783382</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHIN NOK DISPENSARY LIMITED( 善諾藥房有限公司 )</companyName>
+    <companyAddress>SHOP 1 &amp; 2, G/F, TSUEN LOK BUILDING, NO. 22-24 KWAN MUN HAU STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24852856</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHING FUNG DISPENSARY (HONG KONG) COMPANY LIMITED( 成豐中西藥房(香港)有限公司 )</companyName>
+    <companyAddress>SHOP NO. 111, G/F, HIN KENG SHOPPING CENTRE, HIN KENG ESTATE, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26933278</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHING TAI PHARMACY COMPANY O/B RICH LUCK (HONG KONG) LIMITED( 盛泰中西藥房 )</companyName>
+    <companyAddress>FLAT B1-B3, G/F, LAI YUEN APARTMENTS, NO.59 RUSSELL STREET,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>2802 2262</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHING WOO PHARMACY O/B SHING WOO PHARMACY LIMITED( 成和大藥房 )</companyName>
+    <companyAddress>G/F., 31 SING WOO ROAD,HAPPY VALLEY,HK</companyAddress>
+    <district>HAPPY VALLEY</district>
+    <telNo>2368 3119</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHIU TAK DISPENSARY O/B RAINBOW CHASE LIMITED( 兆德大藥房 )</companyName>
+    <companyAddress>SHOP C ON G/F, HILLIER BUILDING, NO. 273 &amp; 277 QUEEN&apos;S ROAD CENTRAL,SHEUNG WAN,HK</companyAddress>
+    <district>SHEUNG WAN</district>
+    <telNo>26632355</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUI SHING YAU LEE DISPENSARY O/B CHEERFUL SMART LIMITED( 信誠有利藥房 )</companyName>
+    <companyAddress>SHOP 16A, G/F, UNITED BUILDING, NOS. 1-7 WU KWONG STREET,HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>27987068</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN CHEONG DISPENSARY O/B MEGA GRACE CORPORATION LIMITED( 信昌中西藥房 )</companyName>
+    <companyAddress>G/F, 438 MA TAU WAI ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>23636939</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN HING DISPENSARY O/B BRIGHT LUCKY LIMITED( 信興藥房 )</companyName>
+    <companyAddress>G/F &amp; COCKLOFT, 378 MA TAU WAI ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>27135098, 94922262 (Mr. WONG)</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN LEE DISPENSARY LIMITED( 順利中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP G05, F3/F, LEE HONG HOUSE, SHUN LEE ESTATE, 15  LEE ON ROAD,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>23898589</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN MING DISPENSARY COMPANY LIMITED( 順明藥房有限公司 )</companyName>
+    <companyAddress>SHOP 7, G/F, SING WOO BUILDING, NO. 8A,8B,10 AND 10A SING WOO ROAD, NOS.2-8 YIK YAM STREET,HAPPY VALLEY,HK</companyAddress>
+    <district>HAPPY VALLEY</district>
+    <telNo>28384388</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN ON DISPENSARY O/B BLOOM HARVEST HOLDINGS LIMITED( 信安中西大藥房 )</companyName>
+    <companyAddress>G/F, NEW SPRING GARDEN MANSION, NO. 47 SPRING GARDEN LANE,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>22034328</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN SANG DISPENSARY O/B RICH PROVIDENCE LIMITED( 信生中西大藥房 )</companyName>
+    <companyAddress>GROUND FLOOR , NO. 6H NELSON STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23323908</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN TAI DISPENSARY LIMITED( 信大藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 1, G/F, CHUEN LUNG BUILDING , 35-39 CHUEN LUNG STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24852688</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN TAI PHARMACY O/B SHUN TAI PHARMACY LIMITED( 信大中西藥房 )</companyName>
+    <companyAddress>SHOP L2-048, LEVEL 2, COMMERCIAL DEVELOPMENT METRO TOWN, 8 KING LING ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>21410108</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SHUN TAK DISPENSARY O/B TIEYE LIMITED( 信德中西藥房 )</companyName>
+    <companyAddress>SHOP A &amp; B ON G/F, SANG CHEONG BUILDING, 276 &amp; 276A MA TAU WAI ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>21755122</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SINCERITY PHARMACY O/B SINCERITY PHARMACY LIMITED( 厚德藥房 )</companyName>
+    <companyAddress>SHOP F-I, G/F, DRAGON RISE, 9-11 PENNINGTON STREET,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>2380 1081</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SKY DILIGENTS MEDICAL LIMITED( 天勤醫藥有限公司 )</companyName>
+    <companyAddress>G/F, NO. 30 HAIPHONG ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23176588</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUN CHEUNG DISPENSARY( 新昌大藥房 )</companyName>
+    <companyAddress>SHOP L4 G/F, SHOP L M/F, HONG KONG MANSION, NO. 1 PATERSON STREET,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>2577 0564</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUN FAI DISPENSARY O/B SUN FAI DISPENSARY LIMITED( 新輝大藥房 )</companyName>
+    <companyAddress>SHOP NOS. 8 AND 9, LEVEL 1, REGENTVILLE , 8 WO MUN STREET, LUEN WO HUI,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>31254720</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUN FAT PHARMACY LIMITED( 新發藥房有限公司 )</companyName>
+    <companyAddress>SHOP A, G/F, 150 SHANGHAI STREET,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>2880 9816</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUN HEALTH PHARMACY LIMITED( 新興藥房有限公司 )</companyName>
+    <companyAddress>FLAT A, G/F, MEZZANINE FLOOR, DUN TAK MANSION, 33 DUNDAS STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>27708222</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUN LEE DISPENSARY LIMITED( 新利西葯房有限公司 )</companyName>
+    <companyAddress>FLAT 19&amp;21, G/F, HONELEY COURT, 94-110 TUEN MUN HEUNG SZE WUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24563915</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUN MING DISPENSARY LIMITED( 新明藥房有限公司 )</companyName>
+    <companyAddress>G/F, 110 CHUNG ON STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24927702</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUN MING DISPENSARY O/B STREAM POWER LIMITED( 新明大藥房 )</companyName>
+    <companyAddress>SHOP 15, G/F, COMET MANSION, 45-67 FUNG CHEUNG ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24789805</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUN TAT ON DISPENSARY COMPANY O/B GOLDEN HEALTH MEDICAL SUPPLY LIMITED( 新達安藥房 )</companyName>
+    <companyAddress>SHOP C &amp; D, G/F, NO. 41 BUTE STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23936983</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUNNING DISPENSARY LTD( 新寧藥房有限公司 )</companyName>
+    <companyAddress>G/F, BLOCK A, 275 HENNESSY ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>25197277</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SUPERB HEALTH PHARMACY O/B MAN WA PHARMACEUTICAL COMPANY LIMITED( 富盈大藥房 )</companyName>
+    <companyAddress>SHOP B , G/F, 48 WING LOK STREET,SHEUNG WAN,HK</companyAddress>
+    <district>SHEUNG WAN</district>
+    <telNo>28691180</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>SURE PROSPER PHARMACY LIMITED( 正興大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 296 KI LUNG STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>27188828</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>T &amp; C SHUN YEE PHARMACY LIMITED( 信義大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 24 WU PAK STREET AND PART OF M/F, 24-26  WU PAK STREET AND PART OF M/F, 10 CHENGTU ROAD,ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>25557773</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TACK LONG DISPENSARY LIMITED( 達隆葯房有限公司 )</companyName>
+    <companyAddress>G/F, 9A LOCK ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23760768</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TACK LONG DISPENSARY LIMITED( 達隆葯房有限公司 )</companyName>
+    <companyAddress>G/F, 1 HANOI ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23661188</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TACK SHING DISPENSARY (HONG KONG) LIMITED( 達城大藥房(香港)有限公司 )</companyName>
+    <companyAddress>FLAT 12, 2/F, FANLING TOWN CENTER, 18 FANLING STATION ROAD,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>21916338</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TACK SHING DISPENSARY O/B MODERN INVESTMENT DEVELOPMENT HOLDINGS LIMITED( 達城大藥房 )</companyName>
+    <companyAddress>SHOP 3062, LEVEL 3, SHATIN LUCKY PLAZA, 1-15 WANG POK STREET,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26886281</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAI LOY DISPENSARY LIMITED( 大來大藥房有限公司 )</companyName>
+    <companyAddress>SHOP J, G/F, 93-115 HIP WO STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>27931310</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAI ON DISPENSARY COMPANY LIMITED( 太安西葯房有限公司 )</companyName>
+    <companyAddress>G/F, 35 TSING YUEN STREET,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26509228</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAI PANG DISPENSARY LIMITED( 大鵬中西藥房有限公司 )</companyName>
+    <companyAddress>SHOP A, G/F, 10-16 LUEN SHING STREET,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>2669 1223</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAI WAH DISPENSARY LTD( 大華西葯房有限公司 )</companyName>
+    <companyAddress>G/F, WING LUNG BUILDING , 240A CASTLE PEAK ROAD,CHEUNG SHA WAN,KLN</companyAddress>
+    <district>CHEUNG SHA WAN</district>
+    <telNo>27294949</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAI WAH DISPENSARY O/B CENTER RAY LIMITED( 大華蔘茸中西大藥房 )</companyName>
+    <companyAddress>SHOP B &amp; C, G/F, 2-4 TUNG CHOI STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>27839385</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAK LUNG PHARMACY O/B TST MEDICINES GROUP LIMITED( 德龍藥房 )</companyName>
+    <companyAddress>SHOP NO 7, G/F, LEE WAI COMMERCIAL BUILDING, NOS 1 &amp; 3 HART AVENUE,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>23602089</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAK MAN DISPENSARY LIMITED( 德民西藥房有限公司 )</companyName>
+    <companyAddress>SHOP G1A, G/F, YUEN WAH BUILDING, WHAMPOA ESTATE, 25-27 TAK MAN STREET,HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>96410208</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAK SHUN DISPENSARY LIMITED( 德信大藥房有限公司 )</companyName>
+    <companyAddress>GROUND FLOOR, NO. 275 CHEUNG SHA WAN ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>27203508</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAK SING DISPENSARY O/B BLOOMING STATE COMPANY LIMITED( 德成大藥房 )</companyName>
+    <companyAddress>G/F, 93 KWEILIN STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23043741</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAK WAH PHARMACY LIMITED( 德華大葯房有限公司 )</companyName>
+    <companyAddress>FLAT B217, SHEK LEI (II) SHOPPING CENTRE, SHEK LEI ESTATE, KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>24232806</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TAK YAN DISPENSARY COMPANY LIMITED( 德仁中西大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 27-29 SHING FONG STREET, LOWER KWAI CHUNG,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>24200339</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TALENT PHARMACY O/B MORAL FAIR LIMITED( 健盈大藥房 )</companyName>
+    <companyAddress>G/F &amp; M/F, NO. 63 HENNESSY ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>25286029</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>THE SUN PHARMACY AND HEALTH CENTRE LIMITED( 康晴藥房及保健中心有限公司 )</companyName>
+    <companyAddress>SHOP 93B, G/F, SHOPPING ARCADE, NO. 79 BROADWAY, STAGE 4, MEI FOO SUN CHUEN,LAI CHI KOK,KLN</companyAddress>
+    <district>LAI CHI KOK</district>
+    <telNo>23712298</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>THE VICTORIA DISPENSARY O/B ELEGANCE CO LTD( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 2, G/F, PEARL ORIENTAL HOUSE, 60 STANLEY STREET,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>25231230</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TIEN LU DISPENSARY( 天力葯房 )</companyName>
+    <companyAddress>G/F, 700 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>25618628</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TIEN LU DISPENSARY (SHAU KEI WAN) COMPANY LIMITED( 天力藥房(筲箕灣)有限公司 )</companyName>
+    <companyAddress>SHOP NOS. 3 &amp; 5 (BEING A PORTION OF SHOP C), G/F, TUNG TAI BUILDING, 118-124 SHAU KEI WAN MAIN STREET EAST,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>29678804</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TIEN LU DISPENSARY LIMITED( 天力藥房有限公司 )</companyName>
+    <companyAddress>SHOP H, G/F, KING FAI BUILDING, 98-112 SHAU KEI WAN MAIN STREET EAST,SHAU KEI WAN,HK</companyAddress>
+    <district>SHAU KEI WAN</district>
+    <telNo>28860263</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TIN CHING DISPENSARY O/B GUAN WANG INTERNATIONAL MEDICINE COMPANY LIMITED( 天晴藥房 )</companyName>
+    <companyAddress>SHOP A56, G/F AND COCKLOFT, HOP YICK PLAZA, 23-27 TAI TONG ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>26199788</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TIN SHUI DISPENSARY( 天瑞中西藥房 )</companyName>
+    <companyAddress>SHOP L037, G/F, TIN YIU PLAZA, TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>26510178</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TIN SING ABERDEEN PHARMACY( 天星藥房 )</companyName>
+    <companyAddress>FLAT B, G/F, 194-196 ABERDEEN MAIN ROAD,ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>25556857</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TIN WUI DISPENSARY( 天滙中西藥房 )</companyName>
+    <companyAddress>SHOP 107, 1/F, TIN SHING SHOPPING CENTRE, TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>31535088</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TONG FU DISPENSARY ( 同福蔘茸中西藥房 )</companyName>
+    <companyAddress>G/F, 15 LOK SHAN ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>23656072</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TOP GOOD DISPENSARY LIMITED( 信安大藥房有限公司 )</companyName>
+    <companyAddress>SHOP 3A, G/F, 42 PARKES STREET,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>27705808</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TRUE HEART PHARMACY O/B TREASURE HINT LIMITED( 荃心日韓藥房 )</companyName>
+    <companyAddress>G/F, NO. 47 CHUNG ON STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24666593</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TSUEN FUNG PHARMACY LIMITED( 荃豐藥房有限公司 )</companyName>
+    <companyAddress>G/F, 50 SAN TSUEN STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24883386</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TSUEN WAI PHARMACY O/B TARGET SPOT LIMITED( 荃威大藥房 )</companyName>
+    <companyAddress>G/F, 84 CHUNG ON STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24133378</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TUNG AH DISPENSARY O/B MUST BRIGHT LIMITED( 東亞大藥房 )</companyName>
+    <companyAddress>SHOP NO. S-215, S-216, ZONE S, H.A.N.D.S YAU OI ESTATE, 4 OI YUNG STREET,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24515112</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TUNG AH PHARMACY COMPANY LIMITED( 東亞藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 1-4, G/F, CHI LOK FA YUEN, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24500818</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TUNG SHING GINSENG DISPENSARY LIMITED( 東昇蔘茸葯房有限公司 )</companyName>
+    <companyAddress>SHOP 2, G/F, WAN TAU TONG SHOPPING CENTRE, WAN TAU TONG ESTATE, TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26501560</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TUNG SING PHARMACY O/B TUNG SING MEDICINE LIMITED( 東昇葯房 )</companyName>
+    <companyAddress>FLAT G104, G/F, YIU ON SHOPPING CENTRE, YIU ON ESTATE, NO. 2 HANG HONG STREET,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26300780</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TUNG WAH PHARMACY O/B DRAGON ASIA DEVELOPMENT LIMITED( 東華中西藥房 )</companyName>
+    <companyAddress>SHOP 96, G/F, FLORA PLAZA, 88 PAK WO ROAD,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>26758837</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>TWGHS BOCHK COMMUNITY PHARMACY O/B TUNG WAH GROUP OF HOSPITALS( 東華三院中銀香港社區藥房 )</companyName>
+    <companyAddress>ROOM 22, 11/F, CHINA UNITED CENTRE, 28 MARBLE ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>37035685</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>U HEALTH O/B UNI HEALTH (HK) LIMITED( 優健 )</companyName>
+    <companyAddress>SHOP NO.235 &amp; 237, LEVEL 2, MCP DISCOVERY, 8 MAU YIP ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>28810207</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>U HEALTH O/B UPROGRESS HEALTH LIMITED( 優健 )</companyName>
+    <companyAddress>SHOP NO. A2, G/F, COMMERCIAL CENTRE PARK VALE, NO.1060 KING&apos;S ROAD,QUARRY BAY,HK</companyAddress>
+    <district>QUARRY BAY</district>
+    <telNo>23688922</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>UNICORN PHARMACY( 友康寧藥房 )</companyName>
+    <companyAddress>G/F, 169 KING&apos;S ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>25121995</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>UNION HOSPITAL POLYCLINIC PHARMACEUTICAL SUPPLIES O/B UNION MEDICAL CENTRE LIMITED( 仁安醫院分科診所藥物供應中心 )</companyName>
+    <companyAddress>SHOP 112, 1/F, H ZENTRE, 15 MIDDLE ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>27359927</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>UNION NUCLEAR ENTERPRISE LIMITED( 仁安核子企業有限公司 )</companyName>
+    <companyAddress>G/F &amp; 1/F, CYCLOTRON UNIT, UNION HOSPITAL, 18 FU KIN STREET,TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>26083941</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>UNISON COSMETIC O/B UNISON COSMETIC PHARMACY LIMITED( 友信日韓藥粧 )</companyName>
+    <companyAddress>SHOP NO. G6, G/F, CHOI YUEN PLAZA, CHOI YUEN ESTATE, CHOI YUEN ROAD,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>21572739</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>UNITED DISPENSARY O/B FORYOU PHARMA LIMITED( 永雋大藥房 )</companyName>
+    <companyAddress>G/F, HONG LOK BUILDING, 51 KING FUK STREET,SAN PO KONG,KLN</companyAddress>
+    <district>SAN PO KONG</district>
+    <telNo>2507 3199</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>UNIVERSE DISPENSARY COMPANY( 環球西藥房 )</companyName>
+    <companyAddress>SHOP A, G/F, 312 LAI CHI KOK ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23615546</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>VANIC PHARMACY O/B LUCK HONEST HOLDINGS LIMITED( 永利西葯房 )</companyName>
+    <companyAddress>SHOP 5, G/F, FAR EAST MANSION, 1-5 TAI FUNG STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24789606</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>VAS PHARMACY LIMITED( 華氏大葯房有限公司 )</companyName>
+    <companyAddress>G/F, 2 FOOK HONG STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24880028</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>VETERINARY SPECIALTY PHARMACY OF ASIA LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP B ON G/F, AND ROOM 1 ON 1/F, FAIR WAY GARDEN, 7 LIBERTY AVENUE,HO MAN TIN,KLN</companyAddress>
+    <district>HO MAN TIN</district>
+    <telNo>24080069</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>VICTORY DISPENSARY( 德勝西藥房 )</companyName>
+    <companyAddress>G/F, 69B WATERLOO ROAD,HO MAN TIN,KLN</companyAddress>
+    <district>HO MAN TIN</district>
+    <telNo>27132516</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WA MAN DISPENSARY LIMITED( 華民藥房有限公司 )</companyName>
+    <companyAddress>G/F &amp; OPEN YARD , NO. 117 ELECTRIC ROAD,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>27751919</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WAH HING DISPENSARY O/B HUA KUN COMPANY LIMITED( 華興中西藥房 )</companyName>
+    <companyAddress>FLAT L333, 03/F, LEUNG KING PLAZA, LEUNG KING ESTATE, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24673800</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WAH HING DISPENSARY O/B WAH HING DISPENSARY LIMITED( 華興大藥房 )</companyName>
+    <companyAddress>UNIT 1, SHOP A&amp;B G/F &amp; COCKLOFT, TAI HING BUILDING, 64 TUEN MUN HEUNG SZE WUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>22519688</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WAH YAN DISPENSARY LIMITED( 華仁大藥房有限公司 )</companyName>
+    <companyAddress>SHOP A, G/F AND THE WHOLE OF THE BASEMENT, MAN HING COMMERCIAL BUILDING, NOS. 79-83 QUEEN&apos;S ROAD CENTRAL,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>28860983</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WAI KING DISPENSARY LIMITED( 偉景西藥房有限公司 )</companyName>
+    <companyAddress>SHOP E, NO. 113-117 SHEK YAM ROAD,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>21872728</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WAN SHING PHARMACY LIMITED( 運城中西大藥房有限公司 )</companyName>
+    <companyAddress>FLAT 2 &amp; 11, G/F, 737-741C NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>27495636</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WANG KEE DISPENSARY LIMITED( 宏基中西藥房有限公司 )</companyName>
+    <companyAddress>G/F, 127 DES VOEUX ROAD WEST,SAI YING PUN,HK</companyAddress>
+    <district>SAI YING PUN</district>
+    <telNo>2547 9698</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WANG TAI DISPENSARY O/B LEADER RELIANCE LIMITED( 宏泰藥房 )</companyName>
+    <companyAddress>SHOP 4, G/F, KAM LUK BUILDING, 71 SHEK YAM ROAD,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>24291988</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WANSHUN DRUG &amp; COSMETICS O/B WANSHUN COSMETICS TRADE DEVELOPMENT COMPANY LIMITED( 萬順安粧藥 )</companyName>
+    <companyAddress>SHOP G12, G/F, KINGS WING PLAZA 2, NO. 1 ON KWAN STREET,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>23838186</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP A, G/F , CROCODILE CENTRE, 79 HOI YUEN ROAD,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>27963055</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 204, LEVEL 2, PACIFIC PLACE, PHASE II, 88 QUEENSWAY,ADMIRALTY,HK</companyAddress>
+    <district>ADMIRALTY</district>
+    <telNo>25231814</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 228, L2, PLAZA HOLLYWOOD, DIAMOND HILL,KLN</companyAddress>
+    <district>DIAMOND HILL</district>
+    <telNo>29555755</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>PORTION OF UNIT MTR-01 , LEVEL MTR, FESTIVAL WALK, 80 TAT CHEE AVENUE,KOWLOON TONG,KLN</companyAddress>
+    <district>KOWLOON TONG</district>
+    <telNo>21808481</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 2136, LEVEL 2, MOSTOWN, MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>26303932</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP G24B, G25 &amp; G26, FORTUNE CITY ONE, CITY ONE SHATIN, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>21446292</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 2 &amp; 3, 8-10, G/F , HING FAT HOUSE, 9-13 KAU YUK ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24731205</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP UNIT F20A, LUK YEUNG GALLERIA, TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>24935895</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 32A &amp; 32B ON G/F, JP PLAZA , 22 PATERSON STREET,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>25608628</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP B169 &amp; B187, LEVEL 1, YOHO MIX, YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24115113</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP F3 &amp; F4, 1/F, KINGSWOOD RICHLY PLAZA, LOCWOOD COURT , 1 TIN WU ROAD,TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>24863709</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>N58 &amp; 65-68, G/F , NO. 5-7 MOUNT STERLING MALL, STAGE 7,MEI FOO,KLN</companyAddress>
+    <district>MEI FOO</district>
+    <telNo>27862427</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. R42 &amp; R43, 3/F, CHOI YUEN PLAZA, SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26390424</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP A, GROUND FLOOR, JD MALL, NO.233 NATHAN ROAD,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>25129055</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 2-383,385-7,396-7, 2/F, CHUNGKING EXPRESS, 36-44 NATHAN ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>27859066</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP C1 &amp; C2, G/F , AND WHOLE OF MEZZANINE FLOOR, WU SANG HOUSE, 655 NATHAN ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>23810999</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP UNIT G52, TELFORD PLAZA 1, KOWLOON BAY,KLN</companyAddress>
+    <district>KOWLOON BAY</district>
+    <telNo>29972491</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP UNIT 311-312, LEVEL 3, MARITIME SQUARE, 33 TSING KING ROAD,TSING YI,NT</companyAddress>
+    <district>TSING YI</district>
+    <telNo>21867292</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 3-10 OF G/F, WHOLE 1/F &amp; 2/F, FORTUNE CENTRE, 44-48 YUN PING ROAD,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>22593069</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>FRONT PORTION OF SHOP C, G/F, HILTON TOWER, 96 GRANVILLE ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>25373091</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>FLAT 6C, G/F , HOI CHU COURT, AC4, ABERDEEN,HK</companyAddress>
+    <district>ABERDEEN</district>
+    <telNo>25540951</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. 927-928, 9TH FLOOR, TIMES SQUARE, CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>25063382</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. 1-073-075 &amp; 1-085-086, LEVEL 1, TSEUNG KWAN O PLAZA, NO. 1 TONG TAK STREET,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>23101305</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 135, 1/F, BLOCK C, DB PLAZA, DISCOVERY BAY CITY, LANTAU ISLAND,NT</companyAddress>
+    <district>LANTAU ISLAND</district>
+    <telNo>29874089</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 226, 2/F, EAST POINT CITY, 8 CHUNG WA ROAD,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>27925268</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOPS 3058, 3087 &amp; 3088, LEVEL 3, LUCKY PLAZA, 1-15 WANG POK STREET,SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26953424</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS.058-059, LEVEL 1, UPTOWN PLAZA, TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>26381547</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP A &amp; B, G/F AND COCKLOFT, CHUNG PAK LAU, 28-30 TAI WAI ROAD,TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>26953424</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 451-453, LEVEL 4, NEW TOWN PLAZA PHASE 1, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26066989</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>G/F &amp; M/F, 205-207 HENNESSY ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>28022719</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. 113B &amp; 114, 1/F, FU TUNG PLAZA, FU TUNG ESTATE, 6 FU TUNG STREET,TUNG CHUNG,NT</companyAddress>
+    <district>TUNG CHUNG</district>
+    <telNo>25286978</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 124, 1/F, CITYPLAZA , 18 TAI KOO SHING ROAD,TAI KOO SHING,HK</companyAddress>
+    <district>TAI KOO SHING</district>
+    <telNo>29159065</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. G73A, G74 &amp; G75, G/F, +WOO (PHASE 1), 12-18 TIN YAN ROAD,TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>27968003</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 113, LEVEL 1, ZONE B, TAI PO MEGA MALL, NO. 8 &amp; 10 ON PONG ROAD,TAI PO,NT</companyAddress>
+    <district>TAI PO</district>
+    <telNo>5977 0639</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 112, 112A, 113, REAR PORTION, 1/F, SOUTH HORIZON MARINA SQUARE WEST COMMERCIAL CENTRE, AP LEI CHAU,HK</companyAddress>
+    <district>AP LEI CHAU</district>
+    <telNo>28710782</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>UNIT S046B OF THE GROUND FLOOR OF BUILDING 10W, PHASE TWO, HONG KONG SCIENCE PARK, PAK SHEK KOK, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26716287</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 291-293, 2/F, SHUN TAK CENTRE, HK MACAU FERRY TERMINAL, 200 CONNAUGHT ROAD CENTRAL,SHEUNG WAN,HK</companyAddress>
+    <district>SHEUNG WAN</district>
+    <telNo>25499632</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 108, 1/F, OLYMPIAN CITY 2, 18 HOI TING ROAD,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>27404262</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOPS 23, 24, 25, 26, 81, 82 AND 83 ON THE FIRST  FLOOR OF THE PODIUM OF ADMIRALTY CENTRE,ADMIRALTY,HK</companyAddress>
+    <district>ADMIRALTY</district>
+    <telNo>31535884</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 101A, FIRST FLOOR, KAI TIN SHOPPING CENTRE, LAM TIN,KLN</companyAddress>
+    <district>LAM TIN</district>
+    <telNo>23400395</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. G3A ON THE GROUND FLOOR , SITE 2, WHAMPOA GARDEN, HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>29945822</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NO. 28B, LEVEL 2, FANLING TOWN CENTRE, FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>26750763</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. L2-018 &amp; L2-019, L2, THE COMMERCIAL DEVELOPMENT OF METRO TOWN, TSEUNG KWAN O TOWN LOT NO. 73,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>35498507</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 222-225, LEVEL 2, MA ON SHAN PLAZA , NO. 608 SAI SHA ROAD,MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>26338730</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 341, LEVEL 3, METROPLAZA, KWAI FONG,NT</companyAddress>
+    <district>KWAI FONG</district>
+    <telNo>31523741</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 2100B-C &amp; 2115-2122, 2/F, TUEN MUN TOWN PLAZA, PHASE 1, 1 TUEN SHING STREET,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24517646</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP NOS. 2116 &amp; 2117, 2/F, LOK FU PLACE, LOK FU ESTATE, 198 JUNCTION ROAD,LOK FU,KLN</companyAddress>
+    <district>LOK FU</district>
+    <telNo>23362817</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>UNIT 1 ON GROUND FLOOR, 228 ELECTRIC ROAD,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>28700593</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOPS UG026-27, UG/F, MCP CENTRAL, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>24580877</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP M-32, MTR LEVEL, V CITY, 83  TUEN MUN HEUNG SZE WUI ROAD,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>24745977</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSON&apos;S THE CHEMIST O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 111, 1/F, ISLAND PLACE, NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>29604647</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSONS HEALTH O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP G1-A, G/F , MELBOURNE PLAZA, 33 QUEEN&apos;S ROAD CENTRAL,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>25230888</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WATSONS HEALTH O/B AS WATSON RETAIL (HK) LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP 3302, LEVEL 3, GATEWAY ARCADE, HARBOUR CITY, 7-23 CANTON ROAD,TSIM SHA TSUI,KLN</companyAddress>
+    <district>TSIM SHA TSUI</district>
+    <telNo>21170820</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WEALTHY DISPENSARY O/B WEALTHY PHARMACY LIMITED( 富城中西大藥房 )</companyName>
+    <companyAddress>SHOP B, A113 - A118, G/F, EAST ASIA GARDEN, 36-60 TEXACO ROAD,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>35904225</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WEI WEI DISPENSARY LIMITED( 惠惠大藥房有限公司 )</companyName>
+    <companyAddress>FLAT D, G/F, SHEUNG FOOK BUILDING, NOS. 92-98 FUK WING STREET, NOS. 143F-143H KWEILIN STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>25111520</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WELL CARE PHARMACY O/B HEALTH CARE MEDICINES LIMITED( 仁心中西藥房 )</companyName>
+    <companyAddress>SHOP NO. 1, G/F, NOS. 259, 261, 261A KI LUNG STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>21231975</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WELLCOME PHARMACY O/B WELLCOME PHARMACY LIMITED( 嘉城西藥房 )</companyName>
+    <companyAddress>PORTION A OF SHOP NO. 3 ON G/F, WAH CHEUNG BUILDING, 117  HOI PA STREET &amp; 28-30 CHUEN LUNG STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>26159013</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WELTRAN PHARMACY O/B CHEERBOND ENTERPRISES LIMITED( 緯昌西藥房 )</companyName>
+    <companyAddress>SHOP NO. 39, G/F, KWAI LAI HOUSE, SHEK YAM ROAD,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>27185125</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WILSON PHARMACY( 宏信藥房 )</companyName>
+    <companyAddress>G/F, 70 SHAM TSENG VILLAGE, SHAM TSENG,NT</companyAddress>
+    <district>SHAM TSENG</district>
+    <telNo>24911968</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING FAT DISPENSARY O/B UNI-HEART HEALTH CO. LIMITED( 榮發藥房 )</companyName>
+    <companyAddress>FLAT/RM 47, G/F, MAN CHIK BUILDING, 45-51 WOOSUNG STREET,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>23880382</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING FAT PHARMACY( 永發西藥房 )</companyName>
+    <companyAddress>SHOP E, G/F, KAM PO BUILDING, 2-8 TUNG LOK STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24787602</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING HING DISPENSARY LIMITED( 永興藥房有限公司 )</companyName>
+    <companyAddress>FLAT 3, G/F, DOUBLE SET COMMERICAL CENTRE, 37A-37B JORDAN ROAD,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>2385 4698</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING HING DISPENSARY O/B GOLDRISE (H.K.) LIMITED( 榮興藥房 )</companyName>
+    <companyAddress>LG/F, WING FAI BUILDING, 174 WELLINGTON STREET,CENTRAL,HK</companyAddress>
+    <district>CENTRAL</district>
+    <telNo>25230980</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING HING DISPENSARY O/B JUSCAN COMPANY LIMITED( 永興葯房 )</companyName>
+    <companyAddress>FLAT 1&amp;2 , G/F AND UNIT 1 &amp; UNIT 2, 1/F, TIEN HUNG BUILDING, 35 MA TAU KOK ROAD,TO KWA WAN,KLN</companyAddress>
+    <district>TO KWA WAN</district>
+    <telNo>23880037</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING HING DISPENSARY O/B WINFIELD (CHINA) LIMITED( 榮興蔘茸中西藥房 )</companyName>
+    <companyAddress>SHOP 29 &amp; 32, G/F, GOLDMINE BUILDING, 345 CHAI WAN ROAD,CHAI WAN,HK</companyAddress>
+    <district>CHAI WAN</district>
+    <telNo>25588665</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING HING MEDICINE LIMITED( 榮興中西藥房有限公司 )</companyName>
+    <companyAddress>FLAT M6, BLOCK 4, SHEK PING HOUSE, LONG PING ESTATE, YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24756593</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING HING PHARMACY O/B SUNNY WING HING PHARMACY LIMITED( 永興大藥房 )</companyName>
+    <companyAddress>SHOPS S7B &amp; S8, G/F, BAUHINIA GARDEN COMMERCIAL CENTRE, 11 TONG CHUN STREET,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>23330198</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING HONG PHARMACY O/B LONG OASIS INTERNATIONAL LIMITED( 永康藥房 )</companyName>
+    <companyAddress>G/F, 43A FA YUEN STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>36891942</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING HONG PHARMACY O/B SHING WAH CENTURY LIMITED( 榮康藥房 )</companyName>
+    <companyAddress>SHOP NO. 24, G/F, CHEONG WAI MANSION, NO. 9A FUNG YAU STREET NORTH,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>26348998</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING KIN PHARMACEUTICALS O/B WING KIN MEDICINE COMPANY LIMITED( 榮健藥房 )</companyName>
+    <companyAddress>G/F, 105 CHUEN LUNG STREET,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>26720551</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING LEE DISPENSARY COMPANY LIMITED( 榮利西藥房有限公司 )</companyName>
+    <companyAddress>G/F, 66-68 NAM CHEONG STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23931638</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING LING DISPENSARY( 永寧西藥房 )</companyName>
+    <companyAddress>G/F, NO. 18 YI CHUN STREET,SAI KUNG,NT</companyAddress>
+    <district>SAI KUNG</district>
+    <telNo>27923677</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING LUNG DISPENSARY LIMITED( 永隆藥房有限公司 )</companyName>
+    <companyAddress>SHOP A1, G/F, SIU HING BUILDING, 230-236 TEMPLE STREET,JORDAN,KLN</companyAddress>
+    <district>JORDAN</district>
+    <telNo>36116036</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING SHING DISPENSARY O/B LUNG SHING PLAZA LIMITED( 永盛中西大藥房 )</companyName>
+    <companyAddress>GROUND FLOOR, NO. 62 SAI YEUNG CHOI STREET SOUTH,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>27788911</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY( 榮華中西葯房 )</companyName>
+    <companyAddress>FLAT G14, G/F, SITE 11, WHAMPOA GARDEN, HUNG HOM,KLN</companyAddress>
+    <district>HUNG HOM</district>
+    <telNo>23561103</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH DISPENSARY (GRANDIOSE) LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>SHOP G64-66, G/F, POPCORN, 9 TONG CHUN STREET,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>27521226</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH DISPENSARY (HAU TAK) LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>FLAT E035-036, G/F, EAST WING OF TKO GATEWAY, HAU TAK ESTATE, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>26233111</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH DISPENSARY (NGAU TAU KOK) LIMITED( 榮華中西藥房 )</companyName>
+    <companyAddress>SHOP NO. 3, UPPER NGAU TAU KOK ESTATE SHOPPING CENTRE, UPPER NGAU TAU KOK ESTATE,NGAU TAU KOK,KLN</companyAddress>
+    <district>NGAU TAU KOK</district>
+    <telNo>23102308</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH DISPENSARY (SHATIN) LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>NOS. G35-36, G/F, FORTUNE CITY ONE, CITY ONE SHATIN, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>26470883</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH DISPENSARY (SHEK YAM) LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>G/F, KWAI FAT BUILDING, 98-100 SHEK YAM ROAD,KWAI CHUNG,NT</companyAddress>
+    <district>KWAI CHUNG</district>
+    <telNo>24252328</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH DISPENSARY (SHEK YAM) LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>ROOM 106-107, 1/F, LEI YUE MUN PLAZA, YAU TONG,KLN</companyAddress>
+    <district>YAU TONG</district>
+    <telNo>23490938</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH DISPENSARY GROUP LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>G/F, CHEUNG TAK MANSION, 26 TSO KUNG SQUARE,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>27411244</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH GROUP DISPENSARY LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>SHOP NO. 103, 1/F, TKO SPOT, SHEUNG TAK ESTATE, TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>21784666</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH MEDICINE (BANYAN) LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>FLAT 43-44, 2/F, THE PACIFICA MALL, 9 SHAM SHING ROAD,LAI CHI KOK,KLN</companyAddress>
+    <district>LAI CHI KOK</district>
+    <telNo>36950217</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH MEDICINE (NT) LIMITED( 榮華參茸中西藥房 )</companyName>
+    <companyAddress>SHOP NO. R118, G/F, BUTTERFLY PLAZA, BUTTERFLY ESTATE, TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>22780071</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DISPENSARY O/B WING WAH MEDICINE GROUP LIMITED( 榮華參茸中西葯房 )</companyName>
+    <companyAddress>SHOP 213B, 2/F, TIN CHAK SHOPPING CENTRE, TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>24863778</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH DRUG STORE O/B WING WAH GROUP DISPENSARY LIMITED( 榮華藥坊 )</companyName>
+    <companyAddress>111-112, 1/F, YAU LAI SHOPPING CENTRE, YAU LAI ESTATE, YAU TONG,KLN</companyAddress>
+    <district>YAU TONG</district>
+    <telNo>27116610</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH FARMACIA O/B WING WAH FARMACIA (HONG KONG) CO., LIMITED( 榮華藥房 )</companyName>
+    <companyAddress>SHOP G102, G/F, CENTRAL HEIGHTS, NO. 9 TONG TAK STREET,TSEUNG KWAN O,NT</companyAddress>
+    <district>TSEUNG KWAN O</district>
+    <telNo>21559638</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH PRESTIGE O/B PANGAEA INDUSTRY GROUP LIMITED( 未有登記中文名稱 )</companyName>
+    <companyAddress>SHOP A226, YOHO MALL II, 8 LONG YAT ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>34685171</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WING WAH PRESTIGE O/B PRESTIGE COMMUNITY PHARMACY LIMITED( 明尚 )</companyName>
+    <companyAddress>SHOP NO. L2-75, LEVEL 2, V WALK, SHAM MONG ROAD,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>29820968</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WIU CHUN DISPENSARY O/B HUNG CHEUNG INDUSTRIAL LIMITED( 回春藥房 )</companyName>
+    <companyAddress>NO. 105 SAN FUNG AVENUE,SHEUNG SHUI,NT</companyAddress>
+    <district>SHEUNG SHUI</district>
+    <telNo>26392053</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WO FUNG DISPENSARY LIMITED( 和豐藥房有限公司 )</companyName>
+    <companyAddress>SHOP B, G/F, LOK FUNG BUILDING, 51 WO FUNG STREET,FANLING,NT</companyAddress>
+    <district>FANLING</district>
+    <telNo>28863771</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WO SHUN TONG PHARMACY LIMITED( 和順堂中西藥房有限公司 )</companyName>
+    <companyAddress>FLAT 505, CHOI TAK SHOPPING CENTRE, CHOI TAK ESTATE, NGAU TAU KOK,KLN</companyAddress>
+    <district>NGAU TAU KOK</district>
+    <telNo>23231123</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WONDER DISPENSARY LTD( 榮泰大藥房有限公司 )</companyName>
+    <companyAddress>G/F, 8-8A TSEUK LUK STREET,SAN PO KONG,KLN</companyAddress>
+    <district>SAN PO KONG</district>
+    <telNo>23214493</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WONDERFUL (HONG KONG) DISPENSARY O/B PROFIT LIMITED( 萬事達(香港)藥房 )</companyName>
+    <companyAddress>SHOP 17, G/F, YIP CHEONG BUILDING, 451 QUEEN&apos;S ROAD WEST,SHEK TONG TSUI,HK</companyAddress>
+    <district>SHEK TONG TSUI</district>
+    <telNo>25468770</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WONDERFUL DISPENSARY( 萬事達西葯房 )</companyName>
+    <companyAddress>SHOP N74B, MOUNT STERLING MALL, MEI FOO,KLN</companyAddress>
+    <district>MEI FOO</district>
+    <telNo>23702200</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WONDERFUL DISPENSARY LIMITED( 威峯大藥房有限公司 )</companyName>
+    <companyAddress>ROOM C1, G/F, WELLCOME MANSION, 233-239 CHEUNG SHA WAN ROAD, 38J &amp; 38K KWEILIN STREET,SHAM SHUI PO,KLN</companyAddress>
+    <district>SHAM SHUI PO</district>
+    <telNo>23865586</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WONDERFUL PHARMACY O/B BILLION YIELD INTERNATIONAL INVESTMENT LIMITED( 千島藥房 )</companyName>
+    <companyAddress>G/F, SHOP E AND COCKLOFT K &amp; L, WAI LEE BUILDING, 997 KING&apos;S ROAD,QUARRY BAY,HK</companyAddress>
+    <district>QUARRY BAY</district>
+    <telNo>29679279</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WOODS PHARMACY (KORNHILL PLAZA) O/B BEST CENTURY INC LIMITED( 活士西藥房(康怡廣場) )</companyName>
+    <companyAddress>SHOP S21-S22, 2/F, KORNHILL PLAZA, 1 KORNHILL ROAD,QUARRY BAY,HK</companyAddress>
+    <district>QUARRY BAY</district>
+    <telNo>61706472</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WOODS PHARMACY O/B OCEAN LOYAL LIMITED( 活士西藥房 )</companyName>
+    <companyAddress>SHOP 2240-41, LEVEL 2, MOSTOWN, MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>25808877</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WORTHY DISPENSARY O/B HEAVEN STAR LIMITED( 森永大藥房 )</companyName>
+    <companyAddress>FLAT 2E, G/F, FUNG SHING BUILDING, 168 CONNAUGHT ROAD WEST,SAI YING PUN,HK</companyAddress>
+    <district>SAI YING PUN</district>
+    <telNo>27838866</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>WUI KONG PHARMACY O/B OCEAN SIGHT LIMITED( 匯港大藥房 )</companyName>
+    <companyAddress>FLAT 8 (260), G/F, KWONG FAT BUILDING, 260-276 SHA TSUI ROAD,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo>26148099</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN CHAI HOSPITAL COMMUNITY PHARMACY O/B YAN CHAI HOSPITAL( 仁濟醫院社區藥房 )</companyName>
+    <companyAddress>SHOP A, G/F, 337-339 SHA TSUI ROAD,TSUEN WAN,NT</companyAddress>
+    <district>TSUEN WAN</district>
+    <telNo></telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN CHAK PHARMACY LIMITED( 恩澤中西大藥房有限公司 )</companyName>
+    <companyAddress>SHOP P10, SHEK MUN SHOPPING CENTRE, SHEK MUN ESTATE, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>23853398</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN CHEONG DISPENSARY O/B SANING LIMITED( 仁昌藥房 )</companyName>
+    <companyAddress>G/F &amp; M/F, 25 SAI TAI STREET,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>24796178</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN FOOK DISPENSARY( 仁福中西葯房 )</companyName>
+    <companyAddress>G/F, ON NING BUILDING, 57 MUT WAH STREET,KWUN TONG,KLN</companyAddress>
+    <district>KWUN TONG</district>
+    <telNo>23435188</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN HONG DISPENSARY O/B COUNTRY VAST LIMITED( 仁康藥房 )</companyName>
+    <companyAddress>FLAT 107, 1/F, THE LANE, 15 PUI SHING ROAD,HANG HAU,NT</companyAddress>
+    <district>HANG HAU</district>
+    <telNo>21410168</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN OI TONG CHENG TING KONG CHARITY DRUG CENTRE O/B YAN OI TONG LIMITED( 仁愛堂鄭丁港善心藥物中心 )</companyName>
+    <companyAddress>ROOM 13, G/F                                               , YAN OI TONG MRS SHIRLEY W.K. SIU MEDICAL CENTRE, YAN OI TONG JOCKEY CLUB COMMUNITY &amp; SPORTS CENTRE, 18 KAI MAN PATH,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>26557763</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN ON DISPENSARY COMPANY LIMITED( 仁安大藥房有限公司 )</companyName>
+    <companyAddress>NO. 211, HENG ON COMMERCIAL CENTRE, HENG ON ESTATE, MA ON SHAN,NT</companyAddress>
+    <district>MA ON SHAN</district>
+    <telNo>26420313</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN ON DISPENSARY O/B TAK HONG LIMITED( 仁安大藥房 )</companyName>
+    <companyAddress>G/F, ON MAY MANSION, 597 SHANGHAI STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>3188 1293</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN ON DISPENSARY O/B YAN SANG HONG KONG LIMITED( 仁安大藥房 )</companyName>
+    <companyAddress>G/F &amp; COCKLOFT, YEE SHUEN MANSION, 50 TAI WAI ROAD,TAI WAI,NT</companyAddress>
+    <district>TAI WAI</district>
+    <telNo>35831988</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN TAK PHARMACY O/B MIGO HONG KONG GROUP LIMITED( 仁德大藥房 )</companyName>
+    <companyAddress>G/F, 60 ELECTRIC ROAD,TIN HAU,HK</companyAddress>
+    <district>TIN HAU</district>
+    <telNo>28873816</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN WOO PHARMACY O/B PERFECT LEADER CORPORATION LIMITED( 仁和中西大藥房 )</companyName>
+    <companyAddress>SHOP B, G/F, HUNG ON BUILDING, 2-4A KING&apos;S ROAD,TIN HAU,HK</companyAddress>
+    <district>TIN HAU</district>
+    <telNo>25126733</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAN YAN DISPENSARY( 仁人中西藥房 )</companyName>
+    <companyAddress>SHOP TC6, TIN CHAK SHOPPING MARKET, TIN SHUI WAI,NT</companyAddress>
+    <district>TIN SHUI WAI</district>
+    <telNo>24863613</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAT SANG DISPENSARY O/B WIDE NATION LIMITED( 溢生藥房 )</companyName>
+    <companyAddress>SHOP A2, G/F, KOON WONG MANSION, 2-18 ON NING ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>28917808</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAT SING DISPENSARY LIMITED( 日昇大藥房有限公司 )</companyName>
+    <companyAddress>G/F AND COCKLOFT, NO 90 CASTLE PEAK ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>3622 3331</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAT TUNG PHARMACY COMPANY LIMITED( 逸東西藥房有限公司 )</companyName>
+    <companyAddress>SHOP NO. 13, G/F, YAT TUNG SHOPPING CENTRE, YAT TUNG ESTATE, 8 YAT TUNG STREET,TUNG CHUNG,NT</companyAddress>
+    <district>TUNG CHUNG</district>
+    <telNo>28699999</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAU MA TEI DISPENSARY LIMITED( 油麻地藥房有限公司 )</companyName>
+    <companyAddress>SHOP C2, G/F, 41-47 PITT STREET,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>27700236</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YAU SANG DISPENSARY O/B YAU SANG DISPENSARY LIMITED( 佑生大藥房 )</companyName>
+    <companyAddress>FLAT/RM 9, G/F, MEI HANG BUILDING, NOS.15-45 KAI MAN PATH,TUEN MUN,NT</companyAddress>
+    <district>TUEN MUN</district>
+    <telNo>25233272</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YEE ON DISPENSARY( 宜安大藥房 )</companyName>
+    <companyAddress>G/F, YEE ON MANSION , 65 CHUN YEUNG STREET,NORTH POINT,HK</companyAddress>
+    <district>NORTH POINT</district>
+    <telNo>25714481</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YIK ON PHARMACY O/B GOOD FAITH MEDICINE LIMITED( 益安中西藥房 )</companyName>
+    <companyAddress>SHOP C, NO 7, G/F, JAT MIN CHUEN MARKET, JAT MIN CHUEN, SHATIN,NT</companyAddress>
+    <district>SHATIN</district>
+    <telNo>2898 8858</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YING KWOK DISPENSARY( 英國藥房 )</companyName>
+    <companyAddress>G/F, 272 LOCKHART ROAD,WAN CHAI,HK</companyAddress>
+    <district>WAN CHAI</district>
+    <telNo>25190487</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YU CHENG O/B PROFIT COME INVESTMENT LIMITED( 譽城 )</companyName>
+    <companyAddress>G/F, 1/F, 2/F &amp; 3/F, 22-24 RUSSELL STREET,CAUSEWAY BAY,HK</companyAddress>
+    <district>CAUSEWAY BAY</district>
+    <telNo>51337757</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YU CHENG PHARMACY LIMITED( 譽城藥房有限公司 )</companyName>
+    <companyAddress>SHOP B2, G/F, FAR EAST CONSORTIUM MONGKOK BUILDING , 244 PORTLAND STREET,MONG KOK,KLN</companyAddress>
+    <district>MONG KOK</district>
+    <telNo>34883277</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YUE FAT PHARMACY O/B PROSPEROUS WAY LIMITED( 裕發西藥房 )</companyName>
+    <companyAddress>PART B OF SHOP 7, G/F &amp; COCKLOFT, SHUN HING BUILDING , 1-3 YUEN LONG ON NING ROAD,YUEN LONG,NT</companyAddress>
+    <district>YUEN LONG</district>
+    <telNo>27838638</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YUE MAN DISPENSARY( 裕民大藥房 )</companyName>
+    <companyAddress>G/F, 136 SHANGHAI STREET,YAU MA TEI,KLN</companyAddress>
+    <district>YAU MA TEI</district>
+    <telNo>27630028</telNo>
+  </licPharmacy>
+  <licPharmacy>
+    <companyName>YURA&apos;S SZE TAK CHEE DISPENSARY O/B YURA&apos;S SZE TAK CHEE (INTERNATIONAL) COMPANY LIMITED( 耀華氏施德之大藥房 )</companyName>
+    <companyAddress>GROUND FLOOR, 283 DES VOEUX ROAD CENTRAL,SHEUNG WAN,HK</companyAddress>
+    <district>SHEUNG WAN</district>
+    <telNo>25455544</telNo>
+  </licPharmacy>
+</licPharmacies>
