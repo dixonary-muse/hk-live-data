@@ -1,4 +1,4 @@
-﻿2027-01-01
+﻿2027-01-02
 
 FeatureID,ParkingSpaceId,Region,Region_tc,Region_sc,District,District_tc,District_sc,SubDistrict,SubDistrict_tc,SubDistrict_sc,Street,Street_tc,Street_sc,SectionOfStreet,SectionOfStreet_tc,SectionOfStreet_sc,Latitude,Longitude,VehicleType,NonMetered
 2065,A101_CL_001,New Territories,新界,新界,North District,北區,北区,Wu Kau Tang,烏蛟騰,乌蛟腾,Bride’s Pool Road,新娘潭路,新娘潭路,Bride’s Pool Road (near Bride’s Pool ex-Bus Terminus),新娘潭路（近新娘潭前巴士總站）,新娘潭路（近新娘潭前巴士总站）,22.502228,114.237742,A
