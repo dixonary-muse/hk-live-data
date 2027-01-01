@@ -16,6 +16,9 @@
  *
  * Tiering: each file has tierMin (minimum refetch interval). Fast
  * files (AQHI/rain/wind/tide/boundary/cross-ferry/water/occupancy)
+ * use tierMin 10 — deliberately below the 15-minute loop cadence,
+ * because tierMin == cadence makes the age check (< tier) skip every
+ * other run, silently halving freshness to 30 minutes — so they
  * refresh every run; daily files (holidays/property/facilities...)
  * only when their last success is older than the tier, so the repo
  * does not churn megabytes of near-identical commits every 15 min.
@@ -46,42 +49,42 @@ const FILES = [
  {
   "key": "aqhi-cht.xml",
   "url": "https://www.aqhi.gov.hk/epd/ddata/html/out/aqhi_ind_rss_ChT.xml",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "aqhi-eng.xml",
   "url": "https://www.aqhi.gov.hk/epd/ddata/html/out/aqhi_ind_rss_Eng.xml",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "pollutants-eng.xml",
   "url": "https://www.aqhi.gov.hk/epd/ddata/html/out/24pc_Eng.xml",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "pollutants-cht.xml",
   "url": "https://www.aqhi.gov.hk/epd/ddata/html/out/24pc_ChT.xml",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "rain-nowcast.csv",
   "url": "https://data.weather.gov.hk/weatherAPI/hko_data/F3/Gridded_rainfall_nowcast.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "tide.csv",
   "url": "https://data.weather.gov.hk/weatherAPI/hko_data/tide/ALL_en.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "wind-en.csv",
   "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "wind-tc.csv",
   "url": "https://data.weather.gov.hk/weatherAPI/hko_data/regional-weather/latest_10min_wind_uc.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "vacancies-tc.json",
@@ -96,12 +99,12 @@ const FILES = [
  {
   "key": "boundary-r.json",
   "url": "https://secure1.info.gov.hk/immd/mobileapps/2bb9ae17/data/CPQueueTimeR.json",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "boundary-v.json",
   "url": "https://secure1.info.gov.hk/immd/mobileapps/2bb9ae17/data/CPQueueTimeV.json",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "street-info.csv",
@@ -111,7 +114,7 @@ const FILES = [
  {
   "key": "street-occupancy.csv",
   "url": "https://resource.data.one.gov.hk/td/psiparkingspaces/occupancystatus/occupancystatus.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "sensor-info.json",
@@ -121,7 +124,7 @@ const FILES = [
  {
   "key": "sensor-occupancy.json",
   "url": "https://data.nmospiot.gov.hk/api/pvds/Download/occupancystatus",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "food-tc.xml",
@@ -231,27 +234,27 @@ const FILES = [
  {
   "key": "water.csv",
   "url": "https://www.esd.wsd.gov.hk/wsms_open_data/WSMS_OPEN_DATA(all).csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "crossferry-arrival-en.csv",
   "url": "https://www.mardep.gov.hk/e_files/en/opendata/arrival_en.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "crossferry-arrival-tc.csv",
   "url": "https://www.mardep.gov.hk/e_files/hk/opendata/arrival_tc.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "crossferry-depart-en.csv",
   "url": "https://www.mardep.gov.hk/e_files/en/opendata/depart_en.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "crossferry-depart-tc.csv",
   "url": "https://www.mardep.gov.hk/e_files/hk/opendata/depart_tc.csv",
-  "tierMin": 15
+  "tierMin": 10
  },
  {
   "key": "stats-cpi.json",
@@ -410,7 +413,7 @@ async function fetchEntry(entry) {
 const ALL = [
   ...FILES,
   { key: "urbtix.xml", url: "https://fs-open-1304240968.cos.ap-hongkong.myqcloud.com/prod/gprd/URBTIX_eventBatch_<YYYYMMDD>.xml", tierMin: 720 },
-  { key: "clp.json", url: "https://api.clp.com.hk/transDist/mgmtEVChargeInfra/v1/getEVChargerList", tierMin: 15 },
+  { key: "clp.json", url: "https://api.clp.com.hk/transDist/mgmtEVChargeInfra/v1/getEVChargerList", tierMin: 10 },
 ];
 
 async function main() {
