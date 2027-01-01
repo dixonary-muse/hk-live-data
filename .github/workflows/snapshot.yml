@@ -1,0 +1,80 @@
+name: Snapshot mirror
+
+# Snapshot mirror data repo for hk-live-dashboard: 22 of the 40
+# open-data sources send no CORS headers, so the browser cannot fetch
+# them directly (and the DATA.GOV.HK Historical Archive route fails
+# from real browsers). This workflow fetches the raw official files
+# server-side into data/ + data/manifest.json; the dashboard reads
+# them same-origin from dixonary-muse.github.io/hk-live-data/data/
+# and labels the snapshot time. Data is split into this repo so the
+# ~96 snapshot commits a day stay out of the dashboard code repo.
+# See tools/snapshot.mjs.
+#
+# Scheduling: GitHub's cron schedule is best-effort and skipped most
+# 15-minute slots on 2027-01-01 (only 1 of 5 landed), so the loop is
+# self-sustaining instead: one job snapshots every 15 minutes for
+# ~5.5 hours, then re-dispatches itself. The 2-hourly cron is only a
+# watchdog to restart the loop if it ever dies. The concurrency group
+# serialises everything (one running, one pending, newer pending
+# replaces older), so watchdog/manual runs can never duplicate the
+# loop — they are absorbed as the pending run and replaced by the
+# loop's own re-dispatch.
+
+on:
+  schedule:
+    - cron: "13 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Snapshot loop (every 15 minutes, ~5.5 hours)
+        id: loop
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in $(seq 1 22); do
+            start=$(date +%s)
+            echo "=== snapshot iteration $i/22 at $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
+            timeout 600 node tools/snapshot.mjs || echo "snapshot.mjs failed (exit $?); keeping previous data"
+            git add data
+            if git diff --cached --quiet; then
+              echo "No snapshot changes."
+            else
+              git commit -m "snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+              if ! git push; then
+                echo "Push failed; rebasing on latest main and retrying once."
+                git pull --rebase origin main && git push || { git rebase --abort 2>/dev/null; echo "Push retry failed; will retry next iteration."; }
+              fi
+            fi
+            if [ "$i" -lt 22 ]; then
+              elapsed=$(( $(date +%s) - start ))
+              wait=$(( 900 - elapsed ))
+              if [ "$wait" -gt 0 ]; then
+                echo "Sleeping ${wait}s until next iteration."
+                sleep "$wait"
+              fi
+            fi
+          done
+      - name: Re-dispatch next loop
+        if: ${{ !cancelled() && steps.loop.outcome == 'success' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run snapshot.yml --ref main
