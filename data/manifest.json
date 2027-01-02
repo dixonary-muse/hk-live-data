@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T07:08:39.296Z",
+ "generatedAt": "2027-01-02T07:09:06.007Z",
  "files": {
   "aqhi-cht.xml": {
    "url": "https://www.aqhi.gov.hk/epd/ddata/html/out/aqhi_ind_rss_ChT.xml",
@@ -42,7 +42,7 @@
    "fetchedAt": null,
    "bytes": null,
    "status": "error",
-   "lastAttempt": "2027-01-02T07:08:39.296Z",
+   "lastAttempt": "2027-01-02T07:09:06.007Z",
    "error": "HTTP 403"
   },
   "crossferry-arrival-en.csv": {
@@ -149,14 +149,14 @@
   },
   "press-en.xml": {
    "url": "https://www.info.gov.hk/gia/rss/general_en.xml",
-   "fetchedAt": "2027-01-02T06:08:39.759Z",
-   "bytes": 365218,
+   "fetchedAt": "2027-01-02T07:09:06.007Z",
+   "bytes": 364646,
    "status": "ok"
   },
   "press-zh.xml": {
    "url": "https://www.info.gov.hk/gia/rss/general_zh.xml",
-   "fetchedAt": "2027-01-02T06:08:39.759Z",
-   "bytes": 287293,
+   "fetchedAt": "2027-01-02T07:09:06.007Z",
+   "bytes": 286441,
    "status": "ok"
   },
   "pricewatch.json": {
@@ -207,7 +207,7 @@
    "fetchedAt": null,
    "bytes": null,
    "status": "error",
-   "lastAttempt": "2027-01-02T07:08:39.296Z",
+   "lastAttempt": "2027-01-02T07:09:06.007Z",
    "error": "HTTP 404"
   },
   "resp-other-2026.csv": {
@@ -221,7 +221,7 @@
    "fetchedAt": null,
    "bytes": null,
    "status": "error",
-   "lastAttempt": "2027-01-02T07:08:39.296Z",
+   "lastAttempt": "2027-01-02T07:09:06.007Z",
    "error": "HTTP 404"
   },
   "restaurants-en.xml": {
@@ -303,13 +303,13 @@
   },
   "vacancies-en.json": {
    "url": "https://www.csb.gov.hk/datagovhk/gov-vacancies/gov-job-vacancies-en.json",
-   "fetchedAt": "2027-01-02T06:08:39.759Z",
+   "fetchedAt": "2027-01-02T07:09:06.007Z",
    "bytes": 455490,
    "status": "ok"
   },
   "vacancies-tc.json": {
    "url": "https://www.csb.gov.hk/datagovhk/gov-vacancies/gov-job-vacancies-tc.json",
-   "fetchedAt": "2027-01-02T06:08:39.759Z",
+   "fetchedAt": "2027-01-02T07:09:06.007Z",
    "bytes": 364036,
    "status": "ok"
   },
