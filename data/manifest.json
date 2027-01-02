@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T12:24:05.182Z",
+ "generatedAt": "2027-01-02T12:24:35.580Z",
  "files": {
   "aqhi-cht.xml": {
    "url": "https://www.aqhi.gov.hk/epd/ddata/html/out/aqhi_ind_rss_ChT.xml",
@@ -42,7 +42,7 @@
    "fetchedAt": null,
    "bytes": null,
    "status": "error",
-   "lastAttempt": "2027-01-02T12:24:05.182Z",
+   "lastAttempt": "2027-01-02T12:24:35.580Z",
    "error": "HTTP 403"
   },
   "crossferry-arrival-en.csv": {
@@ -207,7 +207,7 @@
    "fetchedAt": null,
    "bytes": null,
    "status": "error",
-   "lastAttempt": "2027-01-02T12:24:05.182Z",
+   "lastAttempt": "2027-01-02T12:24:35.580Z",
    "error": "HTTP 404"
   },
   "resp-other-2026.csv": {
@@ -221,7 +221,7 @@
    "fetchedAt": null,
    "bytes": null,
    "status": "error",
-   "lastAttempt": "2027-01-02T12:24:05.182Z",
+   "lastAttempt": "2027-01-02T12:24:35.580Z",
    "error": "HTTP 404"
   },
   "restaurants-en.xml": {
