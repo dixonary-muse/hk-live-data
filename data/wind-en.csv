@@ -1,31 +1,31 @@
 Date time,Automatic Weather Station,10-Minute Mean Wind Direction(Compass points),10-Minute Mean Speed(km/hour),10-Minute Maximum Gust(km/hour)
-202701021510,Central Pier,Northwest,8,12
-202701021510,Chek Lap Kok,North,25,32
-202701021510,Cheung Chau,North,22,30
-202701021510,Cheung Chau Beach,Variable,9,20
-202701021510,Green Island,Northwest,29,39
-202701021510,Hong Kong Sea School,Variable,3,8
-202701021510,Kai Tak,Northwest,8,17
-202701021510,King's Park,Northeast,12,19
-202701021510,Lamma Island,Northwest,21,26
-202701021510,Lau Fau Shan,North,22,26
-202701021510,Ngong Ping,Northeast,18,25
-202701021510,North Point,East,4,7
-202701021510,Peng Chau,Northwest,18,25
-202701021510,Sai Kung,North,19,26
-202701021510,Sha Chau,North,24,35
-202701021510,Sha Tin,North,6,14
-202701021510,Shek Kong,Northeast,15,21
-202701021510,Stanley,West,1,8
-202701021510,Star Ferry,West,6,10
-202701021510,Ta Kwu Ling,North,15,24
-202701021510,Tai Mei Tuk,North,12,23
-202701021510,Tai Po Kau,West,9,19
-202701021510,Tap Mun,North,21,35
-202701021510,Tate's Cairn,North,22,33
-202701021510,Tseung Kwan O,Northeast,12,18
-202701021510,Tsing Yi,North,12,21
-202701021510,Tuen Mun,North,10,19
-202701021510,Waglan Island,Northeast,17,22
-202701021510,Wetland Park,North,3,9
-202701021510,Wong Chuk Hang,Southeast,5,10
+202701021530,Central Pier,Northeast,4,12
+202701021530,Chek Lap Kok,Northwest,27,32
+202701021530,Cheung Chau,North,20,33
+202701021530,Cheung Chau Beach,Variable,9,18
+202701021530,Green Island,Northwest,22,34
+202701021530,Hong Kong Sea School,Northeast,3,9
+202701021530,Kai Tak,North,11,22
+202701021530,King's Park,Northeast,12,20
+202701021530,Lamma Island,Northwest,21,25
+202701021530,Lau Fau Shan,North,24,30
+202701021530,Ngong Ping,Northeast,18,27
+202701021530,North Point,North,11,15
+202701021530,Peng Chau,Northwest,18,26
+202701021530,Sai Kung,North,20,33
+202701021530,Sha Chau,North,24,37
+202701021530,Sha Tin,North,7,15
+202701021530,Shek Kong,Northeast,16,24
+202701021530,Stanley,Variable,1,5
+202701021530,Star Ferry,Variable,1,12
+202701021530,Ta Kwu Ling,North,13,30
+202701021530,Tai Mei Tuk,Northeast,9,14
+202701021530,Tai Po Kau,Northwest,11,19
+202701021530,Tap Mun,North,16,30
+202701021530,Tate's Cairn,North,21,26
+202701021530,Tseung Kwan O,East,14,25
+202701021530,Tsing Yi,Northwest,12,19
+202701021530,Tuen Mun,Northwest,8,18
+202701021530,Waglan Island,Northeast,18,22
+202701021530,Wetland Park,North,3,15
+202701021530,Wong Chuk Hang,Southeast,6,11
